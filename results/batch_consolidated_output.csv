@@ -1,0 +1,102 @@
+ID,QuestionID,nota_final,E_Y_X,C_pm1,U_ord,confianza,requiere_revision,motivo_revision,origen,version_modelo,p1,p2,p3,p4,p5
+RESP_0001,PythonQ002,4,3.2975,0.6774,0.2816,0.7184,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.9035,0.8502,0.6774,0.5136,0.3528
+RESP_0005,PythonQ002,4,3.1235,0.653,0.3093,0.6907,True,U_ord (0.3093) > tau_U (0.29),modelo_revision_pendiente,tfidf-ordinal-logreg-v0.1-proto10q,0.8759,0.7298,0.653,0.5297,0.3351
+RESP_0006,PythonQ002,4,3.523,0.7961,0.1953,0.8047,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.9141,0.84,0.7961,0.7231,0.2497
+RESP_0016,PythonQ002,4,3.4467,0.777,0.2061,0.7939,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.9163,0.8319,0.777,0.683,0.2385
+RESP_0019,PythonQ002,4,3.1705,0.6994,0.2387,0.7613,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.9032,0.8053,0.6994,0.5805,0.182
+RESP_0021,PythonQ002,4,3.5633,0.7548,0.2326,0.7674,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.9198,0.8482,0.7548,0.6774,0.3631
+RESP_0030,PythonQ002,4,3.5916,0.7733,0.224,0.776,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.9178,0.8483,0.7733,0.6961,0.3559
+RESP_0036,PythonQ002,4,3.8192,0.7994,0.2359,0.7641,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.9107,0.8747,0.7994,0.735,0.4994
+RESP_0043,PythonQ002,4,3.8816,0.8447,0.2061,0.7939,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.9216,0.8683,0.8447,0.7908,0.4562
+RESP_0050,PythonQ003,4,4.0304,0.9448,0.1129,0.8871,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.9448,0.9448,0.9448,0.8987,0.2974
+RESP_0057,PythonQ003,4,3.9695,0.9483,0.0973,0.9027,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.9483,0.9483,0.9483,0.8968,0.2279
+RESP_0066,PythonQ003,4,4.087,0.9488,0.117,0.883,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.9488,0.9488,0.9488,0.9048,0.336
+RESP_0068,PythonQ003,4,4.1111,0.9485,0.1188,0.8812,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.9485,0.9485,0.9485,0.9131,0.3525
+RESP_0070,PythonQ003,4,4.0542,0.9416,0.1186,0.8814,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.9416,0.9416,0.9416,0.9057,0.3236
+RESP_0077,PythonQ003,4,3.8982,0.8944,0.1722,0.8278,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.9135,0.9135,0.8944,0.7972,0.3796
+RESP_0079,PythonQ003,5,4.4392,0.8855,0.1122,0.8878,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.9342,0.9316,0.9316,0.8855,0.7564
+RESP_0080,PythonQ003,4,4.0113,0.9213,0.1489,0.8511,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.9469,0.9213,0.9213,0.8439,0.3778
+RESP_0081,PythonQ003,5,4.4378,0.9012,0.1124,0.8876,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.9408,0.9368,0.9368,0.9012,0.7221
+RESP_0091,PythonQ013,4,2.5555,0.5245,0.374,0.626,True,U_ord (0.3740) > tau_U (0.29),modelo_revision_pendiente,tfidf-ordinal-logreg-v0.1-proto10q,0.711,0.5922,0.5245,0.5151,0.2128
+RESP_0097,PythonQ013,4,2.6054,0.5462,0.3633,0.6367,True,U_ord (0.3633) > tau_U (0.29),modelo_revision_pendiente,tfidf-ordinal-logreg-v0.1-proto10q,0.716,0.6039,0.5462,0.5285,0.211
+RESP_0099,PythonQ013,4,2.7361,0.5814,0.3517,0.6483,True,U_ord (0.3517) > tau_U (0.29),modelo_revision_pendiente,tfidf-ordinal-logreg-v0.1-proto10q,0.7202,0.6288,0.5814,0.5584,0.2472
+RESP_0104,PythonQ013,4,2.9651,0.6475,0.3237,0.6763,True,U_ord (0.3237) > tau_U (0.29),modelo_revision_pendiente,tfidf-ordinal-logreg-v0.1-proto10q,0.7412,0.6696,0.6475,0.6151,0.2917
+RESP_0105,PythonQ013,4,2.8026,0.5986,0.3445,0.6555,True,U_ord (0.3445) > tau_U (0.29),modelo_revision_pendiente,tfidf-ordinal-logreg-v0.1-proto10q,0.7261,0.6464,0.5986,0.5691,0.2625
+RESP_0112,PythonQ013,5,3.4527,0.6838,0.3095,0.6905,True,U_ord (0.3095) > tau_U (0.29),modelo_revision_pendiente,tfidf-ordinal-logreg-v0.1-proto10q,0.7467,0.7152,0.6979,0.6838,0.6091
+RESP_0122,PythonQ017,3,2.261,0.5418,0.2971,0.7029,True,U_ord (0.2971) > tau_U (0.29),modelo_revision_pendiente,tfidf-ordinal-logreg-v0.1-proto10q,0.6691,0.6691,0.5496,0.2459,0.1273
+RESP_0123,PythonQ017,3,2.4655,0.6529,0.2429,0.7571,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.7281,0.7281,0.6693,0.2648,0.0752
+RESP_0126,PythonQ017,3,2.1578,0.6,0.2828,0.7172,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.6741,0.6741,0.5236,0.2117,0.0741
+RESP_0135,PythonQ017,3,2.5102,0.5851,0.2629,0.7371,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.7264,0.7264,0.6449,0.271,0.1414
+RESP_0141,PythonQ017,3,2.5614,0.5615,0.266,0.734,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.7183,0.7183,0.6789,0.2889,0.1568
+RESP_0147,PythonQ017,3,3.1477,0.3087,0.3451,0.6549,True,U_ord (0.3451) > tau_U (0.29),modelo_revision_pendiente,tfidf-ordinal-logreg-v0.1-proto10q,0.7696,0.7696,0.6719,0.4756,0.4609
+RESP_0156,PythonQ022,3,2.1918,0.575,0.3261,0.6739,True,U_ord (0.3261) > tau_U (0.29),modelo_revision_pendiente,tfidf-ordinal-logreg-v0.1-proto10q,0.6126,0.6126,0.5555,0.3736,0.0376
+RESP_0157,PythonQ022,2,2.0857,0.4336,0.264,0.736,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.6914,0.6914,0.4064,0.2578,0.0387
+RESP_0160,PythonQ022,3,2.3515,0.6117,0.3078,0.6922,True,U_ord (0.3078) > tau_U (0.29),modelo_revision_pendiente,tfidf-ordinal-logreg-v0.1-proto10q,0.6486,0.6486,0.6089,0.4084,0.0369
+RESP_0164,PythonQ022,2,2.1035,0.4158,0.2665,0.7335,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.6927,0.6927,0.3764,0.2769,0.0648
+RESP_0166,PythonQ022,3,2.5535,0.6044,0.3063,0.6937,True,U_ord (0.3063) > tau_U (0.29),modelo_revision_pendiente,tfidf-ordinal-logreg-v0.1-proto10q,0.6918,0.6918,0.6274,0.4551,0.0874
+RESP_0177,PythonQ022,2,1.9938,0.5468,0.1975,0.8025,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.7516,0.7516,0.2565,0.2048,0.0293
+RESP_0179,PythonQ022,3,2.2971,0.6347,0.2767,0.7233,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.6632,0.6632,0.6303,0.3119,0.0285
+RESP_0180,PythonQ022,3,2.5357,0.6349,0.2956,0.7044,True,U_ord (0.2956) > tau_U (0.29),modelo_revision_pendiente,tfidf-ordinal-logreg-v0.1-proto10q,0.678,0.678,0.673,0.4637,0.0431
+RESP_0181,PythonQ022,4,2.7069,0.704,0.2761,0.7239,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.704,0.704,0.704,0.5511,0.0438
+RESP_0197,PythonQ022,3,2.6037,0.6494,0.2881,0.7119,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.6939,0.6939,0.6939,0.4776,0.0445
+RESP_0199,PythonQ022,4,2.7069,0.704,0.2761,0.7239,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.704,0.704,0.704,0.5511,0.0438
+RESP_0200,PythonQ022,3,2.564,0.7067,0.2144,0.7856,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.7487,0.7487,0.7487,0.2761,0.0419
+RESP_0201,PythonQ022,3,2.6416,0.6588,0.2868,0.7132,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.7013,0.7013,0.7013,0.4953,0.0425
+RESP_0223,PythonQ022,3,2.5961,0.6426,0.2876,0.7124,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.698,0.698,0.683,0.4617,0.0554
+RESP_0228,PythonQ022,4,2.9435,0.7031,0.3117,0.6883,True,U_ord (0.3117) > tau_U (0.29),modelo_revision_pendiente,tfidf-ordinal-logreg-v0.1-proto10q,0.7031,0.7031,0.7031,0.5832,0.2511
+RESP_0242,PythonQ024,2,1.8423,0.673,0.2058,0.7942,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8382,0.5683,0.2502,0.1653,0.0202
+RESP_0247,PythonQ024,2,2.0352,0.6025,0.2179,0.7821,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8307,0.6422,0.3043,0.2282,0.0298
+RESP_0248,PythonQ024,2,2.0849,0.5942,0.2211,0.7789,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8331,0.6566,0.3234,0.2389,0.0328
+RESP_0254,PythonQ024,2,1.9845,0.6267,0.2153,0.7847,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8301,0.624,0.3111,0.2034,0.016
+RESP_0256,PythonQ024,2,2.4666,0.4476,0.2763,0.7237,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8405,0.702,0.4762,0.3929,0.055
+RESP_0267,PythonQ024,2,2.2761,0.5542,0.2446,0.7554,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8356,0.6909,0.4413,0.2814,0.0269
+RESP_0268,PythonQ024,2,2.4961,0.564,0.2687,0.7313,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8874,0.6888,0.4495,0.3234,0.147
+RESP_0271,PythonQ024,4,3.1515,0.7494,0.1898,0.8102,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8809,0.7948,0.7494,0.6762,0.0502
+RESP_0276,PythonQ024,3,2.6438,0.7104,0.2701,0.7299,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8508,0.7433,0.5526,0.4642,0.0329
+RESP_0282,PythonQ024,3,3.0098,0.7123,0.2325,0.7675,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8664,0.815,0.7421,0.4835,0.1027
+RESP_0285,PythonQ024,3,2.497,0.7475,0.2369,0.7631,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8577,0.7742,0.5243,0.314,0.0267
+RESP_0298,PythonQ024,4,2.8791,0.6915,0.2441,0.7559,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8553,0.7784,0.6915,0.5041,0.0498
+RESP_0305,PythonQ024,4,3.2471,0.8009,0.181,0.819,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8703,0.8084,0.8009,0.6914,0.076
+RESP_0308,PythonQ024,4,3.0615,0.6499,0.2564,0.7436,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8745,0.8204,0.6499,0.545,0.1717
+RESP_0309,PythonQ024,3,2.7529,0.5373,0.293,0.707,True,U_ord (0.2930) > tau_U (0.29),modelo_revision_pendiente,tfidf-ordinal-logreg-v0.1-proto10q,0.8882,0.714,0.5418,0.4322,0.1767
+RESP_0313,PythonQ024,3,2.5326,0.6586,0.2678,0.7322,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8317,0.7614,0.5037,0.333,0.1028
+RESP_0316,PythonQ024,4,3.5554,0.8602,0.1512,0.8488,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8754,0.8754,0.8602,0.7886,0.1557
+RESP_0323,PythonQ028,1,1.3316,0.8869,0.155,0.845,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.7783,0.2246,0.1131,0.1131,0.1025
+RESP_0326,PythonQ028,1,1.472,0.8203,0.1863,0.8137,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.7703,0.2816,0.1797,0.1797,0.0606
+RESP_0327,PythonQ028,1,1.2914,0.9015,0.1439,0.8561,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.786,0.2308,0.0985,0.0985,0.0777
+RESP_0335,PythonQ028,1,1.2988,0.9011,0.14,0.86,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.7994,0.2807,0.0989,0.075,0.0448
+RESP_0339,PythonQ028,2,1.9127,0.6465,0.1922,0.8078,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.7962,0.6796,0.1497,0.1497,0.1374
+RESP_0352,PythonQ028,1,2.1706,0.5972,0.3135,0.6865,True,U_ord (0.3135) > tau_U (0.29),modelo_revision_pendiente,tfidf-ordinal-logreg-v0.1-proto10q,0.8014,0.4605,0.4028,0.3954,0.1104
+RESP_0354,PythonQ028,1,1.461,0.9229,0.156,0.844,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8406,0.4174,0.0771,0.0771,0.0489
+RESP_0360,PythonQ028,2,1.9193,0.651,0.2053,0.7947,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8087,0.6376,0.1577,0.1577,0.1577
+RESP_0366,PythonQ028,2,1.7343,0.7735,0.1424,0.8576,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8487,0.6623,0.0882,0.0753,0.0598
+RESP_0373,PythonQ028,3,2.5619,0.5956,0.2928,0.7072,True,U_ord (0.2928) > tau_U (0.29),modelo_revision_pendiente,tfidf-ordinal-logreg-v0.1-proto10q,0.7709,0.6391,0.6391,0.4694,0.0435
+RESP_0374,PythonQ028,3,2.5619,0.5956,0.2928,0.7072,True,U_ord (0.2928) > tau_U (0.29),modelo_revision_pendiente,tfidf-ordinal-logreg-v0.1-proto10q,0.7709,0.6391,0.6391,0.4694,0.0435
+RESP_0379,PythonQ028,3,2.5617,0.5964,0.2924,0.7076,True,U_ord (0.2924) > tau_U (0.29),modelo_revision_pendiente,tfidf-ordinal-logreg-v0.1-proto10q,0.7711,0.6393,0.6393,0.4691,0.0429
+RESP_0391,PythonQ028,5,4.1049,0.8208,0.179,0.821,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8217,0.8208,0.8208,0.8208,0.8208
+RESP_0392,PythonQ028,5,4.1049,0.8208,0.179,0.821,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8217,0.8208,0.8208,0.8208,0.8208
+RESP_0393,PythonQ028,5,4.1049,0.8208,0.179,0.821,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8217,0.8208,0.8208,0.8208,0.8208
+RESP_0394,PythonQ028,5,4.1049,0.8208,0.179,0.821,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8217,0.8208,0.8208,0.8208,0.8208
+RESP_0395,PythonQ028,5,4.1049,0.8208,0.179,0.821,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8217,0.8208,0.8208,0.8208,0.8208
+RESP_0396,PythonQ028,5,4.1049,0.8208,0.179,0.821,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8217,0.8208,0.8208,0.8208,0.8208
+RESP_0397,PythonQ028,5,4.1049,0.8208,0.179,0.821,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8217,0.8208,0.8208,0.8208,0.8208
+RESP_0398,PythonQ028,5,4.1049,0.8208,0.179,0.821,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8217,0.8208,0.8208,0.8208,0.8208
+RESP_0405,PythonQ032,3,2.7882,0.6602,0.2535,0.7465,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8649,0.8219,0.5735,0.3662,0.1617
+RESP_0406,PythonQ032,3,2.9022,0.5202,0.2696,0.7304,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8673,0.8257,0.5841,0.3196,0.3055
+RESP_0407,PythonQ032,3,2.8556,0.6553,0.2334,0.7666,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8773,0.8432,0.6237,0.3235,0.1878
+RESP_0416,PythonQ032,3,3.193,0.4862,0.2779,0.7221,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8818,0.8818,0.6382,0.3956,0.3956
+RESP_0423,PythonQ032,3,3.1321,0.5886,0.2497,0.7503,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8853,0.8853,0.6711,0.3937,0.2967
+RESP_0428,PythonQ032,3,2.9465,0.6259,0.2278,0.7722,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8863,0.8863,0.6313,0.2823,0.2603
+RESP_0434,PythonQ032,3,3.2896,0.5027,0.2635,0.7365,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8883,0.8883,0.7095,0.4179,0.3856
+RESP_0439,PythonQ032,4,3.7945,0.8636,0.2092,0.7908,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8994,0.8994,0.8636,0.7119,0.4202
+RESP_0442,PythonQ039,5,3.2277,0.6608,0.3545,0.6455,True,U_ord (0.3545) > tau_U (0.29),modelo_revision_pendiente,tfidf-ordinal-logreg-v0.1-proto10q,0.7366,0.6608,0.6608,0.6608,0.5087
+RESP_0451,PythonQ039,5,3.599,0.7307,0.2802,0.7198,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.7721,0.7307,0.7307,0.7307,0.6348
+RESP_0452,PythonQ039,5,3.1887,0.633,0.3623,0.6377,True,U_ord (0.3623) > tau_U (0.29),modelo_revision_pendiente,tfidf-ordinal-logreg-v0.1-proto10q,0.7189,0.633,0.633,0.633,0.5708
+RESP_0458,PythonQ039,5,3.2189,0.6315,0.3562,0.6438,True,U_ord (0.3562) > tau_U (0.29),modelo_revision_pendiente,tfidf-ordinal-logreg-v0.1-proto10q,0.7688,0.6315,0.6315,0.6315,0.5555
+RESP_0465,PythonQ039,5,3.7572,0.7464,0.2486,0.7514,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.7715,0.7464,0.7464,0.7464,0.7464
+RESP_0466,PythonQ039,5,3.7572,0.7464,0.2486,0.7514,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.7715,0.7464,0.7464,0.7464,0.7464
+RESP_0477,PythonQ039,5,3.9847,0.8317,0.2031,0.7969,False,,modelo,tfidf-ordinal-logreg-v0.1-proto10q,0.8317,0.8317,0.8317,0.8317,0.6579
+RESP_0482,PythonQ046,5,2.6444,0.5289,0.4711,0.5289,True,U_ord (0.4711) > tau_U (0.29),modelo_revision_pendiente,tfidf-ordinal-logreg-v0.1-proto10q,0.5289,0.5289,0.5289,0.5289,0.5289
+RESP_0483,PythonQ046,5,2.9725,0.5945,0.4055,0.5945,True,U_ord (0.4055) > tau_U (0.29),modelo_revision_pendiente,tfidf-ordinal-logreg-v0.1-proto10q,0.5945,0.5945,0.5945,0.5945,0.5945
+RESP_0493,PythonQ046,5,2.883,0.5766,0.4234,0.5766,True,U_ord (0.4234) > tau_U (0.29),modelo_revision_pendiente,tfidf-ordinal-logreg-v0.1-proto10q,0.5766,0.5766,0.5766,0.5766,0.5766
+RESP_0504,PythonQ046,5,2.8669,0.5734,0.4266,0.5734,True,U_ord (0.4266) > tau_U (0.29),modelo_revision_pendiente,tfidf-ordinal-logreg-v0.1-proto10q,0.5734,0.5734,0.5734,0.5734,0.5734

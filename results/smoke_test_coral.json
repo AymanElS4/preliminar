@@ -1,0 +1,27 @@
+{
+  "is_smoke_test": true,
+  "note": "Prueba de humo con embeddings y logits sintéticos (transformers no instalable/descargable sin certificado SSL en este entorno).",
+  "n_samples": 32,
+  "hidden_size": 768,
+  "initial_bce_loss": 0.747,
+  "after_10_steps_bce_loss": 0.3764,
+  "logits_shape": [
+    32,
+    5
+  ],
+  "monotonicity_verified": true,
+  "decoded_notes_sample": [
+    0,
+    0,
+    4,
+    5,
+    5
+  ],
+  "decoded_u_ord_sample": [
+    0.1503,
+    0.0528,
+    0.1216,
+    0.0496,
+    0.0603
+  ]
+}

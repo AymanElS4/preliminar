@@ -1,0 +1,106 @@
+{
+  "physical_rows_refstd": 4067,
+  "displaced_physical_rows": 28,
+  "affected_logical_records": 27,
+  "reconstructed_logical_records": 4039,
+  "total_questions_in_question_data": 114,
+  "pythonq_questions": 68,
+  "pythonq_responses": 2929,
+  "basicml_questions": 46,
+  "basicml_responses": 1110,
+  "provisional_ccpg1043_pythonq_questions": 63,
+  "provisional_ccpg1043_pythonq_responses": 2707,
+  "report_claimed_questions": 95,
+  "report_claimed_responses": 3474,
+  "human_kappa_unweighted_all": 0.7788,
+  "human_qwk_all": 0.9664,
+  "human_kappa_unweighted_pythonq": 0.7845,
+  "human_qwk_pythonq": 0.9682,
+  "none_literal_preserved_count": 6,
+  "empty_or_dash_count": 3,
+  "target_score_even_distribution_all": {
+    "0": 477,
+    "1": 314,
+    "2": 718,
+    "3": 612,
+    "4": 1015,
+    "5": 903
+  },
+  "target_score_floor_distribution_all": {
+    "0": 477,
+    "1": 422,
+    "2": 610,
+    "3": 863,
+    "4": 764,
+    "5": 903
+  },
+  "subset_10q": {
+    "n_questions": 10,
+    "n_responses": 505,
+    "n_unique_groups": 443,
+    "none_preserved_count": 6,
+    "empty_or_dash_count": 1,
+    "target_score_distribution": {
+      "0": 61,
+      "1": 56,
+      "2": 81,
+      "3": 51,
+      "4": 158,
+      "5": 98
+    },
+    "pct_classes_4_5": 50.69,
+    "pct_classes_0_1": 23.17,
+    "per_question_counts": [
+      {
+        "QuestionID": "PythonQ002",
+        "QuestionType": "Define",
+        "n_responses": 45
+      },
+      {
+        "QuestionID": "PythonQ003",
+        "QuestionType": "Difference",
+        "n_responses": 46
+      },
+      {
+        "QuestionID": "PythonQ013",
+        "QuestionType": "Explain",
+        "n_responses": 29
+      },
+      {
+        "QuestionID": "PythonQ017",
+        "QuestionType": "Difference",
+        "n_responses": 29
+      },
+      {
+        "QuestionID": "PythonQ022",
+        "QuestionType": "Apply",
+        "n_responses": 83
+      },
+      {
+        "QuestionID": "PythonQ024",
+        "QuestionType": "Explain",
+        "n_responses": 85
+      },
+      {
+        "QuestionID": "PythonQ028",
+        "QuestionType": "Apply",
+        "n_responses": 85
+      },
+      {
+        "QuestionID": "PythonQ032",
+        "QuestionType": "Difference",
+        "n_responses": 39
+      },
+      {
+        "QuestionID": "PythonQ039",
+        "QuestionType": "Define",
+        "n_responses": 39
+      },
+      {
+        "QuestionID": "PythonQ046",
+        "QuestionType": "Remember",
+        "n_responses": 25
+      }
+    ]
+  }
+}

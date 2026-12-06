@@ -1,0 +1,10 @@
+{
+  "split_seed": 42,
+  "train_seed": 1044,
+  "tfidf_exact_val_qwk_match": true,
+  "tfidf_exact_test_qwk_match": true,
+  "tfidf_exact_test_mae_match": true,
+  "tfidf_exact_test_predictions_match": true,
+  "tfidf_max_abs_diff_u_ord": 0.0,
+  "xlmr_deterministic_inference_match": true
+}

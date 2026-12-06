@@ -1,0 +1,14 @@
+QuestionID,QuestionType,QuestionText_ES,ReferenceAnswer_ES
+PythonQ002,Define,¿Defina qué es una función?,Una función es un bloque de código reutilizable que está diseñado para realizar una tarea única y específica
+PythonQ003,Difference,¿Cuál es la diferencia entre list y tuple en Python?,list y tuple se diferencian en la mutabilidad. list es mutable mientras que tuple es inmutable
+PythonQ013,Explain,Escriba sobre la estructura de datos dictionary en Python.,Un dictionary es una colección no ordenada de pares clave-valor. Las claves son objetos inmutables y los valores pueden ser mutables o inmutables. Un dictionary contiene claves únicas. Un dictionary vacío se representa con {} o dict() en Python.
+PythonQ017,Difference,Diferencie entre las palabras clave break y continue de Python.,"La sentencia continue, cuando se ejecuta, salta esa iteración particular de un ciclo en Python. Mientras que la sentencia break, cuando se ejecuta, termina la ejecución del ciclo."
+PythonQ022,Apply,Escriba un script en Python para generar los números del 50 al 500.,"for i in range(50,501):
+     print(i)
+o
+print([i for i in range(50,501)])"
+PythonQ024,Explain,Escriba sobre los operadores de división en Python.,"Tenemos dos operadores de división en Python. Son ""/"" y ""//"". ""//"" se llama división entera (floor division) y devuelve el valor entero inferior del resultado obtenido. Mientras que el operador ""/"" devuelve el resultado exacto. Por ejemplo, 5//2 da 2 y 5/2 da 2.5"
+PythonQ028,Apply,Escriba una función en Python para verificar si todos los caracteres de una cadena son dígitos o no.,def check_numeric_string(str): return str.isnumeric()
+PythonQ032,Difference,¿Cuál es la diferencia entre del y remove() en Python?,El propósito de ambos es el mismo pero el comportamiento es diferente. del es una palabra clave usada para eliminar un objeto de la lista usando un índice. remove() es un método usado para eliminar valores de la lista usando el valor.
+PythonQ039,Define,¿Qué se entiende por recursión?,Una función que se llama a sí misma se denomina recursión y esa función se llama función recursiva.
+PythonQ046,Remember,¿Cuál es el valor de retorno por defecto de una función?,None es el valor de retorno por defecto de la función en Python.

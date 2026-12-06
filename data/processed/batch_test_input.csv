@@ -1,0 +1,198 @@
+ID,QuestionID,StudentAnswer_ES
+RESP_0001,PythonQ002,Un conjunto de instrucciones
+RESP_0005,PythonQ002,"La función tiene una palabra clave def, luego el nombre de la función con paréntesis curvos y dentro de ella se escribirá nuestro programa"
+RESP_0006,PythonQ002,Es un grupo de código
+RESP_0016,PythonQ002,Una función hace reutilizable un fragmento específico de código.
+RESP_0019,PythonQ002,Una función es un fragmento de código ejecutado al llamarla
+RESP_0021,PythonQ002,Una función es un bloque de código reutilizable que puede realizar una tarea básica
+RESP_0030,PythonQ002,Es un bloque de código que puede reutilizarse
+RESP_0036,PythonQ002,"Una función es un bloque de código escrito en Python que es reutilizable tantas veces.
+Se puede definir con la palabra clave 
+def function_name(argu):"
+RESP_0043,PythonQ002,Es un bloque de código que realiza cierta tarea
+RESP_0050,PythonQ003,"list es una estructura de datos mutable y ordenada, mientras que tuple es un dato inmutable y ordenado"
+RESP_0057,PythonQ003,list es una estructura de datos mutable mientras que tuple es inmutable
+RESP_0066,PythonQ003,Las listas son mutables y tuple es inmutable.
+RESP_0068,PythonQ003,las listas son mutables las tuplas son inmutables
+RESP_0070,PythonQ003,"Las listas son mutables
+Las tuplas son inmutables"
+RESP_0077,PythonQ003,"list es una estructura de datos mutable, mientras que tuple es una estructura de datos inmutable. 
+Por lo general los métodos predefinidos devuelven un nuevo objeto cuando se aplican sobre una tuple, no puede cambiarse en el lugar. 
+Ejemplo: no podemos ejecutar sort sobre una tuple ya que el método sort cambia el objeto en el lugar, y una tuple es inmutable. 
+sorted puede ejecutarse ya que devuelve un nuevo valor."
+RESP_0079,PythonQ003,"list es mutable. tuple es inmutable.
+list tiene más funciones integradas en comparación con tuple.
+tuple funciona más rápido que list
+tuple se representa con ()
+list se representa con []"
+RESP_0080,PythonQ003,"list es mutable y se representa usando corchetes [ ]
+tuple es inmutable y se representa usando ()"
+RESP_0081,PythonQ003,"list es mutable y tuple es inmutable
+list puede tomar mucha memoria para almacenar y tuple puede tomar menos memoria para almacenar "
+RESP_0091,PythonQ013,es un dictionary
+RESP_0097,PythonQ013,Dict={}
+RESP_0099,PythonQ013,Tiene pares clave-valor
+RESP_0104,PythonQ013,dictionary es no ordenado y es mutable. Consiste en claves y valores.
+RESP_0105,PythonQ013,Contiene pares clave-valor para representar los datos y van encerrados con {}
+RESP_0112,PythonQ013,Un dictionary en Python es una colección no ordenada con elementos separados por una coma y almacenados como un par clave-valor
+RESP_0122,PythonQ017,break nos lleva al final del programa. continue nos lleva del caso actual al siguiente.
+RESP_0123,PythonQ017,"break significa que cuando la sentencia es incorrecta se romperá 
+continue significa que cuando la sentencia es incorrecta continuará. "
+RESP_0126,PythonQ017,Corrección de oración
+RESP_0135,PythonQ017,"break es lo que se usa en ciclos en Python. Si break se ejecuta en el código saldrá de los ciclos
+continue 
+se usa en ciclos para hacer la siguiente iteración"
+RESP_0141,PythonQ017,break se usa para romper el proceso y salir del ciclo. La sentencia continue salta la iteración.
+RESP_0147,PythonQ017,"La diferencia principal entre ambas sentencias es que cuando aparece la palabra clave break, termina la ejecución del ciclo actual y pasa el control al siguiente ciclo o cuerpo principal, mientras que cuando se encuentra la palabra clave continue, salta la iteración actual y ejecuta la siguiente iteración en el ciclo."
+RESP_0156,PythonQ022,numpy
+RESP_0157,PythonQ022,"randint(50,500)"
+RESP_0160,PythonQ022,T
+RESP_0164,PythonQ022,se puede usar comprensión de listas para generar números del 50 al 500
+RESP_0166,PythonQ022,"print(range(50,500))"
+RESP_0177,PythonQ022,"Import random
+x=random.randit(50,500)
+print(x)"
+RESP_0179,PythonQ022,"X=int(input(""enter the value of the number"")
+For x in range 50 to 500
+Print (""x"")"
+RESP_0180,PythonQ022,"[p for p in range(50, 501)]"
+RESP_0181,PythonQ022,"[x for x in range(50,501)]"
+RESP_0197,PythonQ022,"
+for i in range(50, 501) :
+    print(i) "
+RESP_0199,PythonQ022,"[x for x in range(50,501)]"
+RESP_0200,PythonQ022,">>>L=[ i for i in range(50,500)]
+>>>L
+"
+RESP_0201,PythonQ022,"A=50
+B=501
+for i in range(A,B):
+        print(i)"
+RESP_0223,PythonQ022,"int n=50
+while n<=500 :
+    Print(n)
+n++
+"
+RESP_0228,PythonQ022,"range(50,501) o list(range(50,501)) para obtener una lista."
+RESP_0242,PythonQ024,Divide el operando izquierdo por el operando derecho
+RESP_0247,PythonQ024,El operador de división puede dividir los números
+RESP_0248,PythonQ024,El operador de división puede dividir los números.
+RESP_0254,PythonQ024,/ y // son los operadores de división
+RESP_0256,PythonQ024,"1. Es un operador float
+2. Divide el primer operando por el segundo"
+RESP_0267,PythonQ024,"Tenemos 3 tipos de operadores de división en Python. /,%,// división entera, división modular, división piso"
+RESP_0268,PythonQ024," Divide el número a su izquierda por el número a su derecha y devuelve un valor de punto flotante.
+  Divide el número a su izquierda por el número a su derecha, redondea hacia abajo la respuesta y devuelve un número entero."
+RESP_0271,PythonQ024,"/ : da el cociente del número si el residuo da 0, mientras que //: da el cociente del residuo pero redondea hacia abajo el número."
+RESP_0276,PythonQ024,"/: división normal
+// : obtenemos solo cociente
+% : obtenemos residuo"
+RESP_0282,PythonQ024,"El operador de división (//) se usa para realizar división piso lo que significa que da valor entero, mientras que (/) también se usa para realizar división pero da tipo float."
+RESP_0285,PythonQ024,"""/"" y ""//"" son los operadores de división en Python 
+El operador ""/"" da el punto flotante. 
+El operador // da el número entero"
+RESP_0298,PythonQ024,"/ se usa para división y obtenemos valor float
+// se usa para división absoluta y obtenemos valor entero
+% conocido como división modular y obtenemos residuo. "
+RESP_0305,PythonQ024,Hay de tres tipos. / se usa para dar el valor de división como número float. // se usa para dar el valor de división como número entero redondeado. % da el residuo de la división.
+RESP_0308,PythonQ024,"Hay dos tipos de operadores de división en Python. Son,
+1. división (/): usado para dividir un número y devolver el número real, esto puede incluir puntos decimales.
+2. división piso (//): usado para dividir un número y devolver el número que es el piso del valor real de la división.
+"
+RESP_0309,PythonQ024,"hay dos tipos de operadores de división:
+
+/: Divide el número a su izquierda por el número a su derecha y devuelve un valor de punto flotante.
+
+//: Divide el número a su izquierda por el número a su derecha, redondea hacia abajo la respuesta y devuelve un número entero."
+RESP_0313,PythonQ024,"El operador de división (/) en Python convierte implícitamente el resultado en un flotante que se obtiene al dividir un número entre otro número 
+Si el resultado es entero por defecto, el operador de división lo convierte en punto flotante "
+RESP_0316,PythonQ024,"Hay tres operadores de división en Python.
+1. División piso (//): el operador 
+            de división piso (//) obtiene solo el cociente 
+            entero dejando el residuo.
+2. División módulo (%): el operador 
+          de división modular (%) obtiene solo el 
+         residuo. 
+3. División normal (/): el operador 
+       de división normal (/) obtiene el cociente 
+      general sin ninguna modificación.
+Ejemplo:   a=5,b=2
+print (a//b)  #2 será la salida
+print(a%b)  #1 será la salida
+print(a/b)   # 2.5 será la salida"
+RESP_0323,PythonQ028,String.isdigit()
+RESP_0326,PythonQ028,"a=input()
+print(a.isdigit())"
+RESP_0327,PythonQ028,"Usando la función
+  isdigit()"
+RESP_0335,PythonQ028,La función isdigit() se usa para verificar si todos los caracteres son dígitos o no. Devuelve true si todos los caracteres son dígitos y false si no.
+RESP_0339,PythonQ028,Str.is decimal()
+RESP_0352,PythonQ028,"if st == st.isdigit():
+    print(""YES"")
+else:
+    print(""FALSE"")"
+RESP_0354,PythonQ028,isdigit() o isnumeric() o isdecimal()
+RESP_0360,PythonQ028,str.is decimal()
+RESP_0366,PythonQ028,str.isdecimal() se usa para verificar si el número está en una cadena o no
+RESP_0373,PythonQ028,"str=input()
+count=0
+for i in str:
+	if i.isdigit():
+		count+=1
+if count==len(str):
+	print(""All characters are digits"")
+else:
+	print(""Not all characters are digits"")"
+RESP_0374,PythonQ028,"str=input()
+count=0
+for i in str:
+	if i.isdigit():
+		count+=1
+if count==len(str):
+	print(""All characters are digits"")
+else:
+	print(""Not all characters are digits"")
+	"
+RESP_0379,PythonQ028,"str=input()
+count=0
+for i in str:
+	if i.isdigit():
+		count+=1
+if count==len(str):
+	print(""All characters are digits"")
+else:
+	print(""Not All characters are digits"")"
+RESP_0391,PythonQ028,def check_numeric_string(string1):    return True if string1.isnumeric() else False
+RESP_0392,PythonQ028,def check_numeric_string(string1):    return True if string1.isnumeric() else False
+RESP_0393,PythonQ028,def check_numeric_string(string1):    return True if string1.isnumeric() else False
+RESP_0394,PythonQ028,def check_numeric_string(string1):    return True if string1.isnumeric() else False
+RESP_0395,PythonQ028,def check_numeric_string(string1):    return True if string1.isnumeric() else False
+RESP_0396,PythonQ028,def check_numeric_string(string1):    return True if string1.isnumeric() else False
+RESP_0397,PythonQ028,def check_numeric_string(string1):    return True if string1.isnumeric() else False
+RESP_0398,PythonQ028,def check_numeric_string(string1):    return True if string1.isnumeric() else False
+RESP_0405,PythonQ032,"el método remove quita el último valor
+el método del elimina todos los datos"
+RESP_0406,PythonQ032,del eliminará el objeto mencionado entre paréntesis. remove eliminará el valor especificado mencionado entre paréntesis.
+RESP_0407,PythonQ032,El método del() se usa para eliminar la cadena particular y el método remove() se usa para quitar una cadena particular.
+RESP_0416,PythonQ032,del es palabra clave mientras que remove es una función integrada
+RESP_0423,PythonQ032,del() elimina el requerido. remove() elimina un archivo del conjunto.
+RESP_0428,PythonQ032,"del() es una palabra clave y remove() es un método.
+La palabra clave del puede eliminar un solo valor de una lista o eliminar toda la lista a la vez."
+RESP_0434,PythonQ032,"del() es una palabra clave. Puede usarse para eliminar un solo carácter o valor de una lista o puede usarse para toda la lista a la vez, pero remove() es un método integrado. Se usa para eliminar una sola variable de una lista."
+RESP_0439,PythonQ032,"remove() quita el primer valor coincidente, no un índice específico.
+del() quita el elemento en un índice específico."
+RESP_0442,PythonQ039,Llamar al valor por sí mismo. 
+RESP_0451,PythonQ039,Llamándose a sí misma
+RESP_0452,PythonQ039,La recursión es el método que se llama a sí mismo para resolver algunos problemas
+RESP_0458,PythonQ039,Es el método que llama a la función dentro de sí misma
+RESP_0465,PythonQ039,Una función que se llama a sí misma se llama recursión y ese tipo de función se llama función recursiva.
+RESP_0466,PythonQ039,Una función que se llama a sí misma se llama recursión y ese tipo de función se llama función recursiva.
+RESP_0477,PythonQ039,"Recursión significa repetición.
+En el lenguaje Python, la recursión en funciones significa una función llamándose a sí misma dentro de la misma función.
+Ej:- def fun():
+             ----------
+             fun()"
+RESP_0482,PythonQ046,Valor basura
+RESP_0483,PythonQ046,En Python no puede devolver un valor particular
+RESP_0493,PythonQ046,Por defecto una función en Python devuelve el valor None
+RESP_0504,PythonQ046,El valor None se devuelve si no hay una sentencia return explícita

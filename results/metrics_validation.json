@@ -1,0 +1,374 @@
+{
+  "n_samples": 81,
+  "qwk_score1": 0.6196,
+  "qwk_score2": 0.6405,
+  "qwk_avg": 0.6301,
+  "qwk_target": 0.6327,
+  "mae_target": 0.8272,
+  "mae_score1": 0.8395,
+  "mae_score2": 0.8272,
+  "accuracy_pct": 44.44,
+  "macro_f1": 0.4019,
+  "f1_per_class": {
+    "0": 0.3333,
+    "1": 0.3077,
+    "2": 0.3,
+    "3": 0.2424,
+    "4": 0.5614,
+    "5": 0.6667
+  },
+  "n_non_exact_errors": 45,
+  "pct_errors_within_1": 66.67,
+  "pct_all_within_1": 81.48,
+  "rps_target": 0.135,
+  "rps_soft": 0.132,
+  "brier_per_threshold_hard": {
+    "p>=1": 0.1046,
+    "p>=2": 0.1341,
+    "p>=3": 0.1592,
+    "p>=4": 0.188,
+    "p>=5": 0.0892
+  },
+  "brier_per_threshold_soft": {
+    "p>=1": 0.1046,
+    "p>=2": 0.1341,
+    "p>=3": 0.1443,
+    "p>=4": 0.1854,
+    "p>=5": 0.0917
+  },
+  "ece_per_threshold_hard": {
+    "p>=1": 0.0966,
+    "p>=2": 0.1042,
+    "p>=3": 0.071,
+    "p>=4": 0.0846,
+    "p>=5": 0.1155
+  },
+  "hitl_triage": {
+    "tau_u": 0.29,
+    "n_reviewed": 18,
+    "n_auto": 63,
+    "review_rate_pct": 22.22,
+    "mae_auto": 0.7143,
+    "mae_reviewed": 1.2222,
+    "mae_by_uord_interval": [
+      {
+        "interval": "[0.00, 0.15]",
+        "count": 7,
+        "mae": 0.2857
+      },
+      {
+        "interval": "(0.15, 0.25]",
+        "count": 30,
+        "mae": 0.8333
+      },
+      {
+        "interval": "(0.25, 0.35]",
+        "count": 37,
+        "mae": 0.9189
+      },
+      {
+        "interval": "(0.35, 1.00]",
+        "count": 7,
+        "mae": 0.8571
+      }
+    ]
+  },
+  "batch_250_seconds": null,
+  "success_criteria_status": {
+    "superacion_linea_base_acc_>=61.72%": "no_cumplido",
+    "acuerdo_ordinal_qwk_promedio_>=0.75": "no_cumplido",
+    "error_marginal_mae_<0.50": "no_cumplido",
+    "errores_no_exactos_en_+-1_>=80%": "no_cumplido",
+    "equilibrio_macro_f1_>=0.50": "no_cumplido",
+    "triaje_incertidumbre_mae_rev>mae_auto": "cumplido",
+    "eficiencia_250_respuestas_<180s": "no_evaluable"
+  },
+  "confusion_matrix": [
+    [
+      2,
+      2,
+      1,
+      4,
+      1,
+      0
+    ],
+    [
+      0,
+      2,
+      2,
+      2,
+      1,
+      0
+    ],
+    [
+      0,
+      2,
+      3,
+      5,
+      3,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      4,
+      4,
+      1
+    ],
+    [
+      0,
+      0,
+      1,
+      8,
+      16,
+      3
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      4,
+      9
+    ]
+  ],
+  "model": "tfidf-ordinal-logreg-v0.1-proto10q",
+  "train_seconds": 0.3766,
+  "train_valid_samples": 322,
+  "train_special_samples": 1,
+  "val_special_samples": 0,
+  "baseline_summary": {
+    "n_tfidf_features": 5033,
+    "c_reg": 2.0,
+    "pos_weights_train": [
+      0.1259,
+      0.3224,
+      0.6387,
+      1.1538,
+      3.5035
+    ]
+  },
+  "calibrator_params": {
+    "method": "Per-threshold Platt scaling (a_k * z_k + c_k) + PAVA monotonicity",
+    "l2_reg": 0.05,
+    "scales_a_k": [
+      1.0513,
+      1.3511,
+      1.4503,
+      1.242,
+      1.3058
+    ],
+    "biases_c_k": [
+      1.0397,
+      0.7445,
+      0.3147,
+      0.1064,
+      -0.4772
+    ]
+  },
+  "tau_u_selection": {
+    "selected_tau_u": 0.29,
+    "selection_criterion": "Maximizó (MAE_derivadas - MAE_auto) con tasa de revisión en [8%, 40%] sobre validación.",
+    "selected_val_stats": {
+      "tau_u": 0.29,
+      "review_rate": 0.2222,
+      "n_reviewed": 18,
+      "n_auto": 63,
+      "mae_auto": 0.7143,
+      "mae_reviewed": 1.2222,
+      "mae_separation": 0.5079
+    },
+    "grid_search_val": [
+      {
+        "tau_u": 0.15,
+        "review_rate": 0.9136,
+        "n_reviewed": 74,
+        "n_auto": 7,
+        "mae_auto": 0.2857,
+        "mae_reviewed": 0.8784,
+        "mae_separation": 0.5927
+      },
+      {
+        "tau_u": 0.16,
+        "review_rate": 0.8642,
+        "n_reviewed": 70,
+        "n_auto": 11,
+        "mae_auto": 0.3636,
+        "mae_reviewed": 0.9,
+        "mae_separation": 0.5364
+      },
+      {
+        "tau_u": 0.17,
+        "review_rate": 0.8642,
+        "n_reviewed": 70,
+        "n_auto": 11,
+        "mae_auto": 0.3636,
+        "mae_reviewed": 0.9,
+        "mae_separation": 0.5364
+      },
+      {
+        "tau_u": 0.18,
+        "review_rate": 0.8519,
+        "n_reviewed": 69,
+        "n_auto": 12,
+        "mae_auto": 0.4167,
+        "mae_reviewed": 0.8986,
+        "mae_separation": 0.4819
+      },
+      {
+        "tau_u": 0.19,
+        "review_rate": 0.8519,
+        "n_reviewed": 69,
+        "n_auto": 12,
+        "mae_auto": 0.4167,
+        "mae_reviewed": 0.8986,
+        "mae_separation": 0.4819
+      },
+      {
+        "tau_u": 0.2,
+        "review_rate": 0.8025,
+        "n_reviewed": 65,
+        "n_auto": 16,
+        "mae_auto": 0.3125,
+        "mae_reviewed": 0.9538,
+        "mae_separation": 0.6413
+      },
+      {
+        "tau_u": 0.21,
+        "review_rate": 0.7901,
+        "n_reviewed": 64,
+        "n_auto": 17,
+        "mae_auto": 0.3529,
+        "mae_reviewed": 0.9531,
+        "mae_separation": 0.6002
+      },
+      {
+        "tau_u": 0.22,
+        "review_rate": 0.7901,
+        "n_reviewed": 64,
+        "n_auto": 17,
+        "mae_auto": 0.3529,
+        "mae_reviewed": 0.9531,
+        "mae_separation": 0.6002
+      },
+      {
+        "tau_u": 0.23,
+        "review_rate": 0.716,
+        "n_reviewed": 58,
+        "n_auto": 23,
+        "mae_auto": 0.6957,
+        "mae_reviewed": 0.8793,
+        "mae_separation": 0.1837
+      },
+      {
+        "tau_u": 0.24,
+        "review_rate": 0.6543,
+        "n_reviewed": 53,
+        "n_auto": 28,
+        "mae_auto": 0.7143,
+        "mae_reviewed": 0.8868,
+        "mae_separation": 0.1725
+      },
+      {
+        "tau_u": 0.25,
+        "review_rate": 0.5432,
+        "n_reviewed": 44,
+        "n_auto": 37,
+        "mae_auto": 0.7297,
+        "mae_reviewed": 0.9091,
+        "mae_separation": 0.1794
+      },
+      {
+        "tau_u": 0.26,
+        "review_rate": 0.4691,
+        "n_reviewed": 38,
+        "n_auto": 43,
+        "mae_auto": 0.7907,
+        "mae_reviewed": 0.8684,
+        "mae_separation": 0.0777
+      },
+      {
+        "tau_u": 0.27,
+        "review_rate": 0.4321,
+        "n_reviewed": 35,
+        "n_auto": 46,
+        "mae_auto": 0.7826,
+        "mae_reviewed": 0.8857,
+        "mae_separation": 0.1031
+      },
+      {
+        "tau_u": 0.28,
+        "review_rate": 0.3951,
+        "n_reviewed": 32,
+        "n_auto": 49,
+        "mae_auto": 0.8367,
+        "mae_reviewed": 0.8125,
+        "mae_separation": -0.0242
+      },
+      {
+        "tau_u": 0.29,
+        "review_rate": 0.2222,
+        "n_reviewed": 18,
+        "n_auto": 63,
+        "mae_auto": 0.7143,
+        "mae_reviewed": 1.2222,
+        "mae_separation": 0.5079
+      },
+      {
+        "tau_u": 0.3,
+        "review_rate": 0.1852,
+        "n_reviewed": 15,
+        "n_auto": 66,
+        "mae_auto": 0.7727,
+        "mae_reviewed": 1.0667,
+        "mae_separation": 0.2939
+      },
+      {
+        "tau_u": 0.31,
+        "review_rate": 0.1605,
+        "n_reviewed": 13,
+        "n_auto": 68,
+        "mae_auto": 0.8088,
+        "mae_reviewed": 0.9231,
+        "mae_separation": 0.1143
+      },
+      {
+        "tau_u": 0.32,
+        "review_rate": 0.1358,
+        "n_reviewed": 11,
+        "n_auto": 70,
+        "mae_auto": 0.8286,
+        "mae_reviewed": 0.8182,
+        "mae_separation": -0.0104
+      },
+      {
+        "tau_u": 0.33,
+        "review_rate": 0.1358,
+        "n_reviewed": 11,
+        "n_auto": 70,
+        "mae_auto": 0.8286,
+        "mae_reviewed": 0.8182,
+        "mae_separation": -0.0104
+      },
+      {
+        "tau_u": 0.34,
+        "review_rate": 0.0988,
+        "n_reviewed": 8,
+        "n_auto": 73,
+        "mae_auto": 0.8082,
+        "mae_reviewed": 1.0,
+        "mae_separation": 0.1918
+      },
+      {
+        "tau_u": 0.35,
+        "review_rate": 0.0864,
+        "n_reviewed": 7,
+        "n_auto": 74,
+        "mae_auto": 0.8243,
+        "mae_reviewed": 0.8571,
+        "mae_separation": 0.0328
+      }
+    ]
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "n_samples": 101,
+  "qwk_score1": 0.0457,
+  "qwk_score2": 0.0474,
+  "qwk_avg": 0.0466,
+  "qwk_target": 0.0474,
+  "mae_target": 1.3663,
+  "mae_score1": 1.3861,
+  "mae_score2": 1.4653,
+  "accuracy_pct": 26.73,
+  "macro_f1": 0.1051,
+  "f1_per_class": {
+    "0": 0.0,
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.1304,
+    "4": 0.5,
+    "5": 0.0
+  },
+  "n_non_exact_errors": 74,
+  "pct_errors_within_1": 51.35,
+  "pct_all_within_1": 64.36,
+  "rps_target": 0.1868,
+  "rps_soft": 0.1802,
+  "brier_per_threshold_hard": {
+    "p>=1": 0.1231,
+    "p>=2": 0.1797,
+    "p>=3": 0.2208,
+    "p>=4": 0.2375,
+    "p>=5": 0.1728
+  },
+  "brier_per_threshold_soft": {
+    "p>=1": 0.118,
+    "p>=2": 0.1775,
+    "p>=3": 0.2178,
+    "p>=4": 0.2165,
+    "p>=5": 0.1713
+  },
+  "ece_per_threshold_hard": {
+    "p>=1": 0.1109,
+    "p>=2": 0.0591,
+    "p>=3": 0.0462,
+    "p>=4": 0.04,
+    "p>=5": 0.0605
+  },
+  "hitl_triage": {
+    "tau_u": 0.35,
+    "n_reviewed": 14,
+    "n_auto": 87,
+    "review_rate_pct": 13.86,
+    "mae_auto": 1.3103,
+    "mae_reviewed": 1.7143,
+    "mae_by_uord_interval": [
+      {
+        "interval": "[0.00, 0.15]",
+        "count": 0,
+        "mae": null
+      },
+      {
+        "interval": "(0.15, 0.25]",
+        "count": 0,
+        "mae": null
+      },
+      {
+        "interval": "(0.25, 0.35]",
+        "count": 87,
+        "mae": 1.3103
+      },
+      {
+        "interval": "(0.35, 1.00]",
+        "count": 14,
+        "mae": 1.7143
+      }
+    ]
+  },
+  "batch_250_seconds": 60.4065,
+  "success_criteria_status": {
+    "superacion_linea_base_acc_>=61.72%": "no_cumplido",
+    "acuerdo_ordinal_qwk_promedio_>=0.75": "no_cumplido",
+    "error_marginal_mae_<0.50": "no_cumplido",
+    "errores_no_exactos_en_+-1_>=80%": "no_cumplido",
+    "equilibrio_macro_f1_>=0.50": "no_cumplido",
+    "triaje_incertidumbre_mae_rev>mae_auto": "cumplido",
+    "eficiencia_250_respuestas_<180s": "cumplido"
+  },
+  "confusion_matrix": [
+    [
+      0,
+      0,
+      0,
+      4,
+      9,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      5,
+      6,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      9,
+      4,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      3,
+      6,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      8,
+      24,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      8,
+      15,
+      0
+    ]
+  ],
+  "model": "xlm-roberta-base-coral-v0.1-proto10q",
+  "test_special_samples": 0,
+  "none_in_test_count": 0,
+  "tau_u_used": 0.35
+}

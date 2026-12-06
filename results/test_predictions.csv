@@ -1,0 +1,243 @@
+ID,QuestionID,QuestionType,QuestionText_ES,ReferenceAnswer_ES,StudentAnswer_ES,Score1,Score2,avg_score,Target_Score,nota_predicha,E_Y_X,C_pm1,p1,p2,p3,p4,p5,U_ord,requiere_revision,origen,error_absoluto
+RESP_0001,PythonQ002,Define,¿Defina qué es una función?,Una función es un bloque de código reutilizable que está diseñado para realizar una tarea única y específica,Un conjunto de instrucciones,2,1,1.5,2,4,3.2975,0.6774,0.9035,0.8502,0.6774,0.5136,0.3528,0.2816,False,modelo,2
+RESP_0005,PythonQ002,Define,¿Defina qué es una función?,Una función es un bloque de código reutilizable que está diseñado para realizar una tarea única y específica,"La función tiene una palabra clave def, luego el nombre de la función con paréntesis curvos y dentro de ella se escribirá nuestro programa",0,1,0.5,0,4,3.1235,0.653,0.8759,0.7298,0.653,0.5297,0.3351,0.3093,True,modelo,4
+RESP_0006,PythonQ002,Define,¿Defina qué es una función?,Una función es un bloque de código reutilizable que está diseñado para realizar una tarea única y específica,Es un grupo de código,2,1,1.5,2,4,3.523,0.7961,0.9141,0.84,0.7961,0.7231,0.2497,0.1953,False,modelo,2
+RESP_0016,PythonQ002,Define,¿Defina qué es una función?,Una función es un bloque de código reutilizable que está diseñado para realizar una tarea única y específica,Una función hace reutilizable un fragmento específico de código.,4,3,3.5,4,4,3.4467,0.777,0.9163,0.8319,0.777,0.683,0.2385,0.2061,False,modelo,0
+RESP_0019,PythonQ002,Define,¿Defina qué es una función?,Una función es un bloque de código reutilizable que está diseñado para realizar una tarea única y específica,Una función es un fragmento de código ejecutado al llamarla,3,4,3.5,4,4,3.1705,0.6994,0.9032,0.8053,0.6994,0.5805,0.182,0.2387,False,modelo,0
+RESP_0021,PythonQ002,Define,¿Defina qué es una función?,Una función es un bloque de código reutilizable que está diseñado para realizar una tarea única y específica,Una función es un bloque de código reutilizable que puede realizar una tarea básica,5,4,4.5,4,4,3.5633,0.7548,0.9198,0.8482,0.7548,0.6774,0.3631,0.2326,False,modelo,0
+RESP_0030,PythonQ002,Define,¿Defina qué es una función?,Una función es un bloque de código reutilizable que está diseñado para realizar una tarea única y específica,Es un bloque de código que puede reutilizarse,4,4,4.0,4,4,3.5916,0.7733,0.9178,0.8483,0.7733,0.6961,0.3559,0.224,False,modelo,0
+RESP_0036,PythonQ002,Define,¿Defina qué es una función?,Una función es un bloque de código reutilizable que está diseñado para realizar una tarea única y específica,"Una función es un bloque de código escrito en Python que es reutilizable tantas veces.
+Se puede definir con la palabra clave 
+def function_name(argu):",5,5,5.0,5,4,3.8192,0.7994,0.9107,0.8747,0.7994,0.735,0.4994,0.2359,False,modelo,1
+RESP_0043,PythonQ002,Define,¿Defina qué es una función?,Una función es un bloque de código reutilizable que está diseñado para realizar una tarea única y específica,Es un bloque de código que realiza cierta tarea,4,5,4.5,4,4,3.8816,0.8447,0.9216,0.8683,0.8447,0.7908,0.4562,0.2061,False,modelo,0
+RESP_0050,PythonQ003,Difference,¿Cuál es la diferencia entre list y tuple en Python?,list y tuple se diferencian en la mutabilidad. list es mutable mientras que tuple es inmutable,"list es una estructura de datos mutable y ordenada, mientras que tuple es un dato inmutable y ordenado",3,3,3.0,3,4,4.0304,0.9448,0.9448,0.9448,0.9448,0.8987,0.2974,0.1129,False,modelo,1
+RESP_0057,PythonQ003,Difference,¿Cuál es la diferencia entre list y tuple en Python?,list y tuple se diferencian en la mutabilidad. list es mutable mientras que tuple es inmutable,list es una estructura de datos mutable mientras que tuple es inmutable,4,4,4.0,4,4,3.9695,0.9483,0.9483,0.9483,0.9483,0.8968,0.2279,0.0973,False,modelo,0
+RESP_0066,PythonQ003,Difference,¿Cuál es la diferencia entre list y tuple en Python?,list y tuple se diferencian en la mutabilidad. list es mutable mientras que tuple es inmutable,Las listas son mutables y tuple es inmutable.,4,4,4.0,4,4,4.087,0.9488,0.9488,0.9488,0.9488,0.9048,0.336,0.117,False,modelo,0
+RESP_0068,PythonQ003,Difference,¿Cuál es la diferencia entre list y tuple en Python?,list y tuple se diferencian en la mutabilidad. list es mutable mientras que tuple es inmutable,las listas son mutables las tuplas son inmutables,4,4,4.0,4,4,4.1111,0.9485,0.9485,0.9485,0.9485,0.9131,0.3525,0.1188,False,modelo,0
+RESP_0070,PythonQ003,Difference,¿Cuál es la diferencia entre list y tuple en Python?,list y tuple se diferencian en la mutabilidad. list es mutable mientras que tuple es inmutable,"Las listas son mutables
+Las tuplas son inmutables",4,4,4.0,4,4,4.0542,0.9416,0.9416,0.9416,0.9416,0.9057,0.3236,0.1186,False,modelo,0
+RESP_0077,PythonQ003,Difference,¿Cuál es la diferencia entre list y tuple en Python?,list y tuple se diferencian en la mutabilidad. list es mutable mientras que tuple es inmutable,"list es una estructura de datos mutable, mientras que tuple es una estructura de datos inmutable. 
+Por lo general los métodos predefinidos devuelven un nuevo objeto cuando se aplican sobre una tuple, no puede cambiarse en el lugar. 
+Ejemplo: no podemos ejecutar sort sobre una tuple ya que el método sort cambia el objeto en el lugar, y una tuple es inmutable. 
+sorted puede ejecutarse ya que devuelve un nuevo valor.",5,5,5.0,5,4,3.8982,0.8944,0.9135,0.9135,0.8944,0.7972,0.3796,0.1722,False,modelo,1
+RESP_0079,PythonQ003,Difference,¿Cuál es la diferencia entre list y tuple en Python?,list y tuple se diferencian en la mutabilidad. list es mutable mientras que tuple es inmutable,"list es mutable. tuple es inmutable.
+list tiene más funciones integradas en comparación con tuple.
+tuple funciona más rápido que list
+tuple se representa con ()
+list se representa con []",5,5,5.0,5,5,4.4392,0.8855,0.9342,0.9316,0.9316,0.8855,0.7564,0.1122,False,modelo,0
+RESP_0080,PythonQ003,Difference,¿Cuál es la diferencia entre list y tuple en Python?,list y tuple se diferencian en la mutabilidad. list es mutable mientras que tuple es inmutable,"list es mutable y se representa usando corchetes [ ]
+tuple es inmutable y se representa usando ()",5,5,5.0,5,4,4.0113,0.9213,0.9469,0.9213,0.9213,0.8439,0.3778,0.1489,False,modelo,1
+RESP_0081,PythonQ003,Difference,¿Cuál es la diferencia entre list y tuple en Python?,list y tuple se diferencian en la mutabilidad. list es mutable mientras que tuple es inmutable,"list es mutable y tuple es inmutable
+list puede tomar mucha memoria para almacenar y tuple puede tomar menos memoria para almacenar ",5,5,5.0,5,5,4.4378,0.9012,0.9408,0.9368,0.9368,0.9012,0.7221,0.1124,False,modelo,0
+RESP_0091,PythonQ013,Explain,Escriba sobre la estructura de datos dictionary en Python.,Un dictionary es una colección no ordenada de pares clave-valor. Las claves son objetos inmutables y los valores pueden ser mutables o inmutables. Un dictionary contiene claves únicas. Un dictionary vacío se representa con {} o dict() en Python.,es un dictionary,0,0,0.0,0,4,2.5555,0.5245,0.711,0.5922,0.5245,0.5151,0.2128,0.374,True,modelo,4
+RESP_0097,PythonQ013,Explain,Escriba sobre la estructura de datos dictionary en Python.,Un dictionary es una colección no ordenada de pares clave-valor. Las claves son objetos inmutables y los valores pueden ser mutables o inmutables. Un dictionary contiene claves únicas. Un dictionary vacío se representa con {} o dict() en Python.,Dict={},1,1,1.0,1,4,2.6054,0.5462,0.716,0.6039,0.5462,0.5285,0.211,0.3633,True,modelo,3
+RESP_0099,PythonQ013,Explain,Escriba sobre la estructura de datos dictionary en Python.,Un dictionary es una colección no ordenada de pares clave-valor. Las claves son objetos inmutables y los valores pueden ser mutables o inmutables. Un dictionary contiene claves únicas. Un dictionary vacío se representa con {} o dict() en Python.,Tiene pares clave-valor,2,1,1.5,2,4,2.7361,0.5814,0.7202,0.6288,0.5814,0.5584,0.2472,0.3517,True,modelo,2
+RESP_0104,PythonQ013,Explain,Escriba sobre la estructura de datos dictionary en Python.,Un dictionary es una colección no ordenada de pares clave-valor. Las claves son objetos inmutables y los valores pueden ser mutables o inmutables. Un dictionary contiene claves únicas. Un dictionary vacío se representa con {} o dict() en Python.,dictionary es no ordenado y es mutable. Consiste en claves y valores.,4,3,3.5,4,4,2.9651,0.6475,0.7412,0.6696,0.6475,0.6151,0.2917,0.3237,True,modelo,0
+RESP_0105,PythonQ013,Explain,Escriba sobre la estructura de datos dictionary en Python.,Un dictionary es una colección no ordenada de pares clave-valor. Las claves son objetos inmutables y los valores pueden ser mutables o inmutables. Un dictionary contiene claves únicas. Un dictionary vacío se representa con {} o dict() en Python.,Contiene pares clave-valor para representar los datos y van encerrados con {},4,3,3.5,4,4,2.8026,0.5986,0.7261,0.6464,0.5986,0.5691,0.2625,0.3445,True,modelo,0
+RESP_0112,PythonQ013,Explain,Escriba sobre la estructura de datos dictionary en Python.,Un dictionary es una colección no ordenada de pares clave-valor. Las claves son objetos inmutables y los valores pueden ser mutables o inmutables. Un dictionary contiene claves únicas. Un dictionary vacío se representa con {} o dict() en Python.,Un dictionary en Python es una colección no ordenada con elementos separados por una coma y almacenados como un par clave-valor,4,4,4.0,4,5,3.4527,0.6838,0.7467,0.7152,0.6979,0.6838,0.6091,0.3095,True,modelo,1
+RESP_0122,PythonQ017,Difference,Diferencie entre las palabras clave break y continue de Python.,"La sentencia continue, cuando se ejecuta, salta esa iteración particular de un ciclo en Python. Mientras que la sentencia break, cuando se ejecuta, termina la ejecución del ciclo.",break nos lleva al final del programa. continue nos lleva del caso actual al siguiente.,0,0,0.0,0,3,2.261,0.5418,0.6691,0.6691,0.5496,0.2459,0.1273,0.2971,True,modelo,3
+RESP_0123,PythonQ017,Difference,Diferencie entre las palabras clave break y continue de Python.,"La sentencia continue, cuando se ejecuta, salta esa iteración particular de un ciclo en Python. Mientras que la sentencia break, cuando se ejecuta, termina la ejecución del ciclo.","break significa que cuando la sentencia es incorrecta se romperá 
+continue significa que cuando la sentencia es incorrecta continuará. ",0,0,0.0,0,3,2.4655,0.6529,0.7281,0.7281,0.6693,0.2648,0.0752,0.2429,False,modelo,3
+RESP_0126,PythonQ017,Difference,Diferencie entre las palabras clave break y continue de Python.,"La sentencia continue, cuando se ejecuta, salta esa iteración particular de un ciclo en Python. Mientras que la sentencia break, cuando se ejecuta, termina la ejecución del ciclo.",Corrección de oración,0,0,0.0,0,3,2.1578,0.6,0.6741,0.6741,0.5236,0.2117,0.0741,0.2828,False,modelo,3
+RESP_0135,PythonQ017,Difference,Diferencie entre las palabras clave break y continue de Python.,"La sentencia continue, cuando se ejecuta, salta esa iteración particular de un ciclo en Python. Mientras que la sentencia break, cuando se ejecuta, termina la ejecución del ciclo.","break es lo que se usa en ciclos en Python. Si break se ejecuta en el código saldrá de los ciclos
+continue 
+se usa en ciclos para hacer la siguiente iteración",4,3,3.5,4,3,2.5102,0.5851,0.7264,0.7264,0.6449,0.271,0.1414,0.2629,False,modelo,1
+RESP_0141,PythonQ017,Difference,Diferencie entre las palabras clave break y continue de Python.,"La sentencia continue, cuando se ejecuta, salta esa iteración particular de un ciclo en Python. Mientras que la sentencia break, cuando se ejecuta, termina la ejecución del ciclo.",break se usa para romper el proceso y salir del ciclo. La sentencia continue salta la iteración.,4,4,4.0,4,3,2.5614,0.5615,0.7183,0.7183,0.6789,0.2889,0.1568,0.266,False,modelo,1
+RESP_0147,PythonQ017,Difference,Diferencie entre las palabras clave break y continue de Python.,"La sentencia continue, cuando se ejecuta, salta esa iteración particular de un ciclo en Python. Mientras que la sentencia break, cuando se ejecuta, termina la ejecución del ciclo.","La diferencia principal entre ambas sentencias es que cuando aparece la palabra clave break, termina la ejecución del ciclo actual y pasa el control al siguiente ciclo o cuerpo principal, mientras que cuando se encuentra la palabra clave continue, salta la iteración actual y ejecuta la siguiente iteración en el ciclo.",5,5,5.0,5,3,3.1477,0.3087,0.7696,0.7696,0.6719,0.4756,0.4609,0.3451,True,modelo,2
+RESP_0156,PythonQ022,Apply,Escriba un script en Python para generar los números del 50 al 500.,"for i in range(50,501):
+     print(i)
+o
+print([i for i in range(50,501)])",numpy,0,0,0.0,0,3,2.1918,0.575,0.6126,0.6126,0.5555,0.3736,0.0376,0.3261,True,modelo,3
+RESP_0157,PythonQ022,Apply,Escriba un script en Python para generar los números del 50 al 500.,"for i in range(50,501):
+     print(i)
+o
+print([i for i in range(50,501)])","randint(50,500)",0,0,0.0,0,2,2.0857,0.4336,0.6914,0.6914,0.4064,0.2578,0.0387,0.264,False,modelo,2
+RESP_0160,PythonQ022,Apply,Escriba un script en Python para generar los números del 50 al 500.,"for i in range(50,501):
+     print(i)
+o
+print([i for i in range(50,501)])",T,0,0,0.0,0,3,2.3515,0.6117,0.6486,0.6486,0.6089,0.4084,0.0369,0.3078,True,modelo,3
+RESP_0164,PythonQ022,Apply,Escriba un script en Python para generar los números del 50 al 500.,"for i in range(50,501):
+     print(i)
+o
+print([i for i in range(50,501)])",se puede usar comprensión de listas para generar números del 50 al 500,1,1,1.0,1,2,2.1035,0.4158,0.6927,0.6927,0.3764,0.2769,0.0648,0.2665,False,modelo,1
+RESP_0166,PythonQ022,Apply,Escriba un script en Python para generar los números del 50 al 500.,"for i in range(50,501):
+     print(i)
+o
+print([i for i in range(50,501)])","print(range(50,500))",2,1,1.5,2,3,2.5535,0.6044,0.6918,0.6918,0.6274,0.4551,0.0874,0.3063,True,modelo,1
+RESP_0177,PythonQ022,Apply,Escriba un script en Python para generar los números del 50 al 500.,"for i in range(50,501):
+     print(i)
+o
+print([i for i in range(50,501)])","Import random
+x=random.randit(50,500)
+print(x)",2,2,2.0,2,2,1.9938,0.5468,0.7516,0.7516,0.2565,0.2048,0.0293,0.1975,False,modelo,0
+RESP_0179,PythonQ022,Apply,Escriba un script en Python para generar los números del 50 al 500.,"for i in range(50,501):
+     print(i)
+o
+print([i for i in range(50,501)])","X=int(input(""enter the value of the number"")
+For x in range 50 to 500
+Print (""x"")",2,2,2.0,2,3,2.2971,0.6347,0.6632,0.6632,0.6303,0.3119,0.0285,0.2767,False,modelo,1
+RESP_0180,PythonQ022,Apply,Escriba un script en Python para generar los números del 50 al 500.,"for i in range(50,501):
+     print(i)
+o
+print([i for i in range(50,501)])","[p for p in range(50, 501)]",3,3,3.0,3,3,2.5357,0.6349,0.678,0.678,0.673,0.4637,0.0431,0.2956,True,modelo,0
+RESP_0181,PythonQ022,Apply,Escriba un script en Python para generar los números del 50 al 500.,"for i in range(50,501):
+     print(i)
+o
+print([i for i in range(50,501)])","[x for x in range(50,501)]",3,3,3.0,3,4,2.7069,0.704,0.704,0.704,0.704,0.5511,0.0438,0.2761,False,modelo,1
+RESP_0197,PythonQ022,Apply,Escriba un script en Python para generar los números del 50 al 500.,"for i in range(50,501):
+     print(i)
+o
+print([i for i in range(50,501)])","
+for i in range(50, 501) :
+    print(i) ",4,4,4.0,4,3,2.6037,0.6494,0.6939,0.6939,0.6939,0.4776,0.0445,0.2881,False,modelo,1
+RESP_0199,PythonQ022,Apply,Escriba un script en Python para generar los números del 50 al 500.,"for i in range(50,501):
+     print(i)
+o
+print([i for i in range(50,501)])","[x for x in range(50,501)]",4,4,4.0,4,4,2.7069,0.704,0.704,0.704,0.704,0.5511,0.0438,0.2761,False,modelo,0
+RESP_0200,PythonQ022,Apply,Escriba un script en Python para generar los números del 50 al 500.,"for i in range(50,501):
+     print(i)
+o
+print([i for i in range(50,501)])",">>>L=[ i for i in range(50,500)]
+>>>L
+",4,4,4.0,4,3,2.564,0.7067,0.7487,0.7487,0.7487,0.2761,0.0419,0.2144,False,modelo,1
+RESP_0201,PythonQ022,Apply,Escriba un script en Python para generar los números del 50 al 500.,"for i in range(50,501):
+     print(i)
+o
+print([i for i in range(50,501)])","A=50
+B=501
+for i in range(A,B):
+        print(i)",4,4,4.0,4,3,2.6416,0.6588,0.7013,0.7013,0.7013,0.4953,0.0425,0.2868,False,modelo,1
+RESP_0223,PythonQ022,Apply,Escriba un script en Python para generar los números del 50 al 500.,"for i in range(50,501):
+     print(i)
+o
+print([i for i in range(50,501)])","int n=50
+while n<=500 :
+    Print(n)
+n++
+",4,4,4.0,4,3,2.5961,0.6426,0.698,0.698,0.683,0.4617,0.0554,0.2876,False,modelo,1
+RESP_0228,PythonQ022,Apply,Escriba un script en Python para generar los números del 50 al 500.,"for i in range(50,501):
+     print(i)
+o
+print([i for i in range(50,501)])","range(50,501) o list(range(50,501)) para obtener una lista.",4,4,4.0,4,4,2.9435,0.7031,0.7031,0.7031,0.7031,0.5832,0.2511,0.3117,True,modelo,0
+RESP_0242,PythonQ024,Explain,Escriba sobre los operadores de división en Python.,"Tenemos dos operadores de división en Python. Son ""/"" y ""//"". ""//"" se llama división entera (floor division) y devuelve el valor entero inferior del resultado obtenido. Mientras que el operador ""/"" devuelve el resultado exacto. Por ejemplo, 5//2 da 2 y 5/2 da 2.5",Divide el operando izquierdo por el operando derecho,1,1,1.0,1,2,1.8423,0.673,0.8382,0.5683,0.2502,0.1653,0.0202,0.2058,False,modelo,1
+RESP_0247,PythonQ024,Explain,Escriba sobre los operadores de división en Python.,"Tenemos dos operadores de división en Python. Son ""/"" y ""//"". ""//"" se llama división entera (floor division) y devuelve el valor entero inferior del resultado obtenido. Mientras que el operador ""/"" devuelve el resultado exacto. Por ejemplo, 5//2 da 2 y 5/2 da 2.5",El operador de división puede dividir los números,1,1,1.0,1,2,2.0352,0.6025,0.8307,0.6422,0.3043,0.2282,0.0298,0.2179,False,modelo,1
+RESP_0248,PythonQ024,Explain,Escriba sobre los operadores de división en Python.,"Tenemos dos operadores de división en Python. Son ""/"" y ""//"". ""//"" se llama división entera (floor division) y devuelve el valor entero inferior del resultado obtenido. Mientras que el operador ""/"" devuelve el resultado exacto. Por ejemplo, 5//2 da 2 y 5/2 da 2.5",El operador de división puede dividir los números.,1,1,1.0,1,2,2.0849,0.5942,0.8331,0.6566,0.3234,0.2389,0.0328,0.2211,False,modelo,1
+RESP_0254,PythonQ024,Explain,Escriba sobre los operadores de división en Python.,"Tenemos dos operadores de división en Python. Son ""/"" y ""//"". ""//"" se llama división entera (floor division) y devuelve el valor entero inferior del resultado obtenido. Mientras que el operador ""/"" devuelve el resultado exacto. Por ejemplo, 5//2 da 2 y 5/2 da 2.5",/ y // son los operadores de división,2,2,2.0,2,2,1.9845,0.6267,0.8301,0.624,0.3111,0.2034,0.016,0.2153,False,modelo,0
+RESP_0256,PythonQ024,Explain,Escriba sobre los operadores de división en Python.,"Tenemos dos operadores de división en Python. Son ""/"" y ""//"". ""//"" se llama división entera (floor division) y devuelve el valor entero inferior del resultado obtenido. Mientras que el operador ""/"" devuelve el resultado exacto. Por ejemplo, 5//2 da 2 y 5/2 da 2.5","1. Es un operador float
+2. Divide el primer operando por el segundo",2,2,2.0,2,2,2.4666,0.4476,0.8405,0.702,0.4762,0.3929,0.055,0.2763,False,modelo,0
+RESP_0267,PythonQ024,Explain,Escriba sobre los operadores de división en Python.,"Tenemos dos operadores de división en Python. Son ""/"" y ""//"". ""//"" se llama división entera (floor division) y devuelve el valor entero inferior del resultado obtenido. Mientras que el operador ""/"" devuelve el resultado exacto. Por ejemplo, 5//2 da 2 y 5/2 da 2.5","Tenemos 3 tipos de operadores de división en Python. /,%,// división entera, división modular, división piso",2,2,2.0,2,2,2.2761,0.5542,0.8356,0.6909,0.4413,0.2814,0.0269,0.2446,False,modelo,0
+RESP_0268,PythonQ024,Explain,Escriba sobre los operadores de división en Python.,"Tenemos dos operadores de división en Python. Son ""/"" y ""//"". ""//"" se llama división entera (floor division) y devuelve el valor entero inferior del resultado obtenido. Mientras que el operador ""/"" devuelve el resultado exacto. Por ejemplo, 5//2 da 2 y 5/2 da 2.5"," Divide el número a su izquierda por el número a su derecha y devuelve un valor de punto flotante.
+  Divide el número a su izquierda por el número a su derecha, redondea hacia abajo la respuesta y devuelve un número entero.",3,3,3.0,3,2,2.4961,0.564,0.8874,0.6888,0.4495,0.3234,0.147,0.2687,False,modelo,1
+RESP_0271,PythonQ024,Explain,Escriba sobre los operadores de división en Python.,"Tenemos dos operadores de división en Python. Son ""/"" y ""//"". ""//"" se llama división entera (floor division) y devuelve el valor entero inferior del resultado obtenido. Mientras que el operador ""/"" devuelve el resultado exacto. Por ejemplo, 5//2 da 2 y 5/2 da 2.5","/ : da el cociente del número si el residuo da 0, mientras que //: da el cociente del residuo pero redondea hacia abajo el número.",3,3,3.0,3,4,3.1515,0.7494,0.8809,0.7948,0.7494,0.6762,0.0502,0.1898,False,modelo,1
+RESP_0276,PythonQ024,Explain,Escriba sobre los operadores de división en Python.,"Tenemos dos operadores de división en Python. Son ""/"" y ""//"". ""//"" se llama división entera (floor division) y devuelve el valor entero inferior del resultado obtenido. Mientras que el operador ""/"" devuelve el resultado exacto. Por ejemplo, 5//2 da 2 y 5/2 da 2.5","/: división normal
+// : obtenemos solo cociente
+% : obtenemos residuo",3,3,3.0,3,3,2.6438,0.7104,0.8508,0.7433,0.5526,0.4642,0.0329,0.2701,False,modelo,0
+RESP_0282,PythonQ024,Explain,Escriba sobre los operadores de división en Python.,"Tenemos dos operadores de división en Python. Son ""/"" y ""//"". ""//"" se llama división entera (floor division) y devuelve el valor entero inferior del resultado obtenido. Mientras que el operador ""/"" devuelve el resultado exacto. Por ejemplo, 5//2 da 2 y 5/2 da 2.5","El operador de división (//) se usa para realizar división piso lo que significa que da valor entero, mientras que (/) también se usa para realizar división pero da tipo float.",4,3,3.5,4,3,3.0098,0.7123,0.8664,0.815,0.7421,0.4835,0.1027,0.2325,False,modelo,1
+RESP_0285,PythonQ024,Explain,Escriba sobre los operadores de división en Python.,"Tenemos dos operadores de división en Python. Son ""/"" y ""//"". ""//"" se llama división entera (floor division) y devuelve el valor entero inferior del resultado obtenido. Mientras que el operador ""/"" devuelve el resultado exacto. Por ejemplo, 5//2 da 2 y 5/2 da 2.5","""/"" y ""//"" son los operadores de división en Python 
+El operador ""/"" da el punto flotante. 
+El operador // da el número entero",4,4,4.0,4,3,2.497,0.7475,0.8577,0.7742,0.5243,0.314,0.0267,0.2369,False,modelo,1
+RESP_0298,PythonQ024,Explain,Escriba sobre los operadores de división en Python.,"Tenemos dos operadores de división en Python. Son ""/"" y ""//"". ""//"" se llama división entera (floor division) y devuelve el valor entero inferior del resultado obtenido. Mientras que el operador ""/"" devuelve el resultado exacto. Por ejemplo, 5//2 da 2 y 5/2 da 2.5","/ se usa para división y obtenemos valor float
+// se usa para división absoluta y obtenemos valor entero
+% conocido como división modular y obtenemos residuo. ",4,4,4.0,4,4,2.8791,0.6915,0.8553,0.7784,0.6915,0.5041,0.0498,0.2441,False,modelo,0
+RESP_0305,PythonQ024,Explain,Escriba sobre los operadores de división en Python.,"Tenemos dos operadores de división en Python. Son ""/"" y ""//"". ""//"" se llama división entera (floor division) y devuelve el valor entero inferior del resultado obtenido. Mientras que el operador ""/"" devuelve el resultado exacto. Por ejemplo, 5//2 da 2 y 5/2 da 2.5",Hay de tres tipos. / se usa para dar el valor de división como número float. // se usa para dar el valor de división como número entero redondeado. % da el residuo de la división.,4,4,4.0,4,4,3.2471,0.8009,0.8703,0.8084,0.8009,0.6914,0.076,0.181,False,modelo,0
+RESP_0308,PythonQ024,Explain,Escriba sobre los operadores de división en Python.,"Tenemos dos operadores de división en Python. Son ""/"" y ""//"". ""//"" se llama división entera (floor division) y devuelve el valor entero inferior del resultado obtenido. Mientras que el operador ""/"" devuelve el resultado exacto. Por ejemplo, 5//2 da 2 y 5/2 da 2.5","Hay dos tipos de operadores de división en Python. Son,
+1. división (/): usado para dividir un número y devolver el número real, esto puede incluir puntos decimales.
+2. división piso (//): usado para dividir un número y devolver el número que es el piso del valor real de la división.
+",4,4,4.0,4,4,3.0615,0.6499,0.8745,0.8204,0.6499,0.545,0.1717,0.2564,False,modelo,0
+RESP_0309,PythonQ024,Explain,Escriba sobre los operadores de división en Python.,"Tenemos dos operadores de división en Python. Son ""/"" y ""//"". ""//"" se llama división entera (floor division) y devuelve el valor entero inferior del resultado obtenido. Mientras que el operador ""/"" devuelve el resultado exacto. Por ejemplo, 5//2 da 2 y 5/2 da 2.5","hay dos tipos de operadores de división:
+
+/: Divide el número a su izquierda por el número a su derecha y devuelve un valor de punto flotante.
+
+//: Divide el número a su izquierda por el número a su derecha, redondea hacia abajo la respuesta y devuelve un número entero.",5,4,4.5,4,3,2.7529,0.5373,0.8882,0.714,0.5418,0.4322,0.1767,0.293,True,modelo,1
+RESP_0313,PythonQ024,Explain,Escriba sobre los operadores de división en Python.,"Tenemos dos operadores de división en Python. Son ""/"" y ""//"". ""//"" se llama división entera (floor division) y devuelve el valor entero inferior del resultado obtenido. Mientras que el operador ""/"" devuelve el resultado exacto. Por ejemplo, 5//2 da 2 y 5/2 da 2.5","El operador de división (/) en Python convierte implícitamente el resultado en un flotante que se obtiene al dividir un número entre otro número 
+Si el resultado es entero por defecto, el operador de división lo convierte en punto flotante ",5,5,5.0,5,3,2.5326,0.6586,0.8317,0.7614,0.5037,0.333,0.1028,0.2678,False,modelo,2
+RESP_0316,PythonQ024,Explain,Escriba sobre los operadores de división en Python.,"Tenemos dos operadores de división en Python. Son ""/"" y ""//"". ""//"" se llama división entera (floor division) y devuelve el valor entero inferior del resultado obtenido. Mientras que el operador ""/"" devuelve el resultado exacto. Por ejemplo, 5//2 da 2 y 5/2 da 2.5","Hay tres operadores de división en Python.
+1. División piso (//): el operador 
+            de división piso (//) obtiene solo el cociente 
+            entero dejando el residuo.
+2. División módulo (%): el operador 
+          de división modular (%) obtiene solo el 
+         residuo. 
+3. División normal (/): el operador 
+       de división normal (/) obtiene el cociente 
+      general sin ninguna modificación.
+Ejemplo:   a=5,b=2
+print (a//b)  #2 será la salida
+print(a%b)  #1 será la salida
+print(a/b)   # 2.5 será la salida",5,5,5.0,5,4,3.5554,0.8602,0.8754,0.8754,0.8602,0.7886,0.1557,0.1512,False,modelo,1
+RESP_0323,PythonQ028,Apply,Escriba una función en Python para verificar si todos los caracteres de una cadena son dígitos o no.,def check_numeric_string(str): return str.isnumeric(),String.isdigit(),0,0,0.0,0,1,1.3316,0.8869,0.7783,0.2246,0.1131,0.1131,0.1025,0.155,False,modelo,1
+RESP_0326,PythonQ028,Apply,Escriba una función en Python para verificar si todos los caracteres de una cadena son dígitos o no.,def check_numeric_string(str): return str.isnumeric(),"a=input()
+print(a.isdigit())",1,1,1.0,1,1,1.472,0.8203,0.7703,0.2816,0.1797,0.1797,0.0606,0.1863,False,modelo,0
+RESP_0327,PythonQ028,Apply,Escriba una función en Python para verificar si todos los caracteres de una cadena son dígitos o no.,def check_numeric_string(str): return str.isnumeric(),"Usando la función
+  isdigit()",1,1,1.0,1,1,1.2914,0.9015,0.786,0.2308,0.0985,0.0985,0.0777,0.1439,False,modelo,0
+RESP_0335,PythonQ028,Apply,Escriba una función en Python para verificar si todos los caracteres de una cadena son dígitos o no.,def check_numeric_string(str): return str.isnumeric(),La función isdigit() se usa para verificar si todos los caracteres son dígitos o no. Devuelve true si todos los caracteres son dígitos y false si no.,1,1,1.0,1,1,1.2988,0.9011,0.7994,0.2807,0.0989,0.075,0.0448,0.14,False,modelo,0
+RESP_0339,PythonQ028,Apply,Escriba una función en Python para verificar si todos los caracteres de una cadena son dígitos o no.,def check_numeric_string(str): return str.isnumeric(),Str.is decimal(),1,1,1.0,1,2,1.9127,0.6465,0.7962,0.6796,0.1497,0.1497,0.1374,0.1922,False,modelo,1
+RESP_0352,PythonQ028,Apply,Escriba una función en Python para verificar si todos los caracteres de una cadena son dígitos o no.,def check_numeric_string(str): return str.isnumeric(),"if st == st.isdigit():
+    print(""YES"")
+else:
+    print(""FALSE"")",3,2,2.5,2,1,2.1706,0.5972,0.8014,0.4605,0.4028,0.3954,0.1104,0.3135,True,modelo,1
+RESP_0354,PythonQ028,Apply,Escriba una función en Python para verificar si todos los caracteres de una cadena son dígitos o no.,def check_numeric_string(str): return str.isnumeric(),isdigit() o isnumeric() o isdecimal(),2,2,2.0,2,1,1.461,0.9229,0.8406,0.4174,0.0771,0.0771,0.0489,0.156,False,modelo,1
+RESP_0360,PythonQ028,Apply,Escriba una función en Python para verificar si todos los caracteres de una cadena son dígitos o no.,def check_numeric_string(str): return str.isnumeric(),str.is decimal(),2,2,2.0,2,2,1.9193,0.651,0.8087,0.6376,0.1577,0.1577,0.1577,0.2053,False,modelo,0
+RESP_0366,PythonQ028,Apply,Escriba una función en Python para verificar si todos los caracteres de una cadena son dígitos o no.,def check_numeric_string(str): return str.isnumeric(),str.isdecimal() se usa para verificar si el número está en una cadena o no,2,2,2.0,2,2,1.7343,0.7735,0.8487,0.6623,0.0882,0.0753,0.0598,0.1424,False,modelo,0
+RESP_0373,PythonQ028,Apply,Escriba una función en Python para verificar si todos los caracteres de una cadena son dígitos o no.,def check_numeric_string(str): return str.isnumeric(),"str=input()
+count=0
+for i in str:
+	if i.isdigit():
+		count+=1
+if count==len(str):
+	print(""All characters are digits"")
+else:
+	print(""Not all characters are digits"")",4,3,3.5,4,3,2.5619,0.5956,0.7709,0.6391,0.6391,0.4694,0.0435,0.2928,True,modelo,1
+RESP_0374,PythonQ028,Apply,Escriba una función en Python para verificar si todos los caracteres de una cadena son dígitos o no.,def check_numeric_string(str): return str.isnumeric(),"str=input()
+count=0
+for i in str:
+	if i.isdigit():
+		count+=1
+if count==len(str):
+	print(""All characters are digits"")
+else:
+	print(""Not all characters are digits"")
+	",3,3,3.0,3,3,2.5619,0.5956,0.7709,0.6391,0.6391,0.4694,0.0435,0.2928,True,modelo,0
+RESP_0379,PythonQ028,Apply,Escriba una función en Python para verificar si todos los caracteres de una cadena son dígitos o no.,def check_numeric_string(str): return str.isnumeric(),"str=input()
+count=0
+for i in str:
+	if i.isdigit():
+		count+=1
+if count==len(str):
+	print(""All characters are digits"")
+else:
+	print(""Not All characters are digits"")",4,4,4.0,4,3,2.5617,0.5964,0.7711,0.6393,0.6393,0.4691,0.0429,0.2924,True,modelo,1
+RESP_0391,PythonQ028,Apply,Escriba una función en Python para verificar si todos los caracteres de una cadena son dígitos o no.,def check_numeric_string(str): return str.isnumeric(),def check_numeric_string(string1):    return True if string1.isnumeric() else False,5,5,5.0,5,5,4.1049,0.8208,0.8217,0.8208,0.8208,0.8208,0.8208,0.179,False,modelo,0
+RESP_0392,PythonQ028,Apply,Escriba una función en Python para verificar si todos los caracteres de una cadena son dígitos o no.,def check_numeric_string(str): return str.isnumeric(),def check_numeric_string(string1):    return True if string1.isnumeric() else False,5,5,5.0,5,5,4.1049,0.8208,0.8217,0.8208,0.8208,0.8208,0.8208,0.179,False,modelo,0
+RESP_0393,PythonQ028,Apply,Escriba una función en Python para verificar si todos los caracteres de una cadena son dígitos o no.,def check_numeric_string(str): return str.isnumeric(),def check_numeric_string(string1):    return True if string1.isnumeric() else False,5,5,5.0,5,5,4.1049,0.8208,0.8217,0.8208,0.8208,0.8208,0.8208,0.179,False,modelo,0
+RESP_0394,PythonQ028,Apply,Escriba una función en Python para verificar si todos los caracteres de una cadena son dígitos o no.,def check_numeric_string(str): return str.isnumeric(),def check_numeric_string(string1):    return True if string1.isnumeric() else False,5,5,5.0,5,5,4.1049,0.8208,0.8217,0.8208,0.8208,0.8208,0.8208,0.179,False,modelo,0
+RESP_0395,PythonQ028,Apply,Escriba una función en Python para verificar si todos los caracteres de una cadena son dígitos o no.,def check_numeric_string(str): return str.isnumeric(),def check_numeric_string(string1):    return True if string1.isnumeric() else False,5,5,5.0,5,5,4.1049,0.8208,0.8217,0.8208,0.8208,0.8208,0.8208,0.179,False,modelo,0
+RESP_0396,PythonQ028,Apply,Escriba una función en Python para verificar si todos los caracteres de una cadena son dígitos o no.,def check_numeric_string(str): return str.isnumeric(),def check_numeric_string(string1):    return True if string1.isnumeric() else False,5,5,5.0,5,5,4.1049,0.8208,0.8217,0.8208,0.8208,0.8208,0.8208,0.179,False,modelo,0
+RESP_0397,PythonQ028,Apply,Escriba una función en Python para verificar si todos los caracteres de una cadena son dígitos o no.,def check_numeric_string(str): return str.isnumeric(),def check_numeric_string(string1):    return True if string1.isnumeric() else False,5,5,5.0,5,5,4.1049,0.8208,0.8217,0.8208,0.8208,0.8208,0.8208,0.179,False,modelo,0
+RESP_0398,PythonQ028,Apply,Escriba una función en Python para verificar si todos los caracteres de una cadena son dígitos o no.,def check_numeric_string(str): return str.isnumeric(),def check_numeric_string(string1):    return True if string1.isnumeric() else False,5,5,5.0,5,5,4.1049,0.8208,0.8217,0.8208,0.8208,0.8208,0.8208,0.179,False,modelo,0
+RESP_0405,PythonQ032,Difference,¿Cuál es la diferencia entre del y remove() en Python?,El propósito de ambos es el mismo pero el comportamiento es diferente. del es una palabra clave usada para eliminar un objeto de la lista usando un índice. remove() es un método usado para eliminar valores de la lista usando el valor.,"el método remove quita el último valor
+el método del elimina todos los datos",0,0,0.0,0,3,2.7882,0.6602,0.8649,0.8219,0.5735,0.3662,0.1617,0.2535,False,modelo,3
+RESP_0406,PythonQ032,Difference,¿Cuál es la diferencia entre del y remove() en Python?,El propósito de ambos es el mismo pero el comportamiento es diferente. del es una palabra clave usada para eliminar un objeto de la lista usando un índice. remove() es un método usado para eliminar valores de la lista usando el valor.,del eliminará el objeto mencionado entre paréntesis. remove eliminará el valor especificado mencionado entre paréntesis.,1,1,1.0,1,3,2.9022,0.5202,0.8673,0.8257,0.5841,0.3196,0.3055,0.2696,False,modelo,2
+RESP_0407,PythonQ032,Difference,¿Cuál es la diferencia entre del y remove() en Python?,El propósito de ambos es el mismo pero el comportamiento es diferente. del es una palabra clave usada para eliminar un objeto de la lista usando un índice. remove() es un método usado para eliminar valores de la lista usando el valor.,El método del() se usa para eliminar la cadena particular y el método remove() se usa para quitar una cadena particular.,1,1,1.0,1,3,2.8556,0.6553,0.8773,0.8432,0.6237,0.3235,0.1878,0.2334,False,modelo,2
+RESP_0416,PythonQ032,Difference,¿Cuál es la diferencia entre del y remove() en Python?,El propósito de ambos es el mismo pero el comportamiento es diferente. del es una palabra clave usada para eliminar un objeto de la lista usando un índice. remove() es un método usado para eliminar valores de la lista usando el valor.,del es palabra clave mientras que remove es una función integrada,3,3,3.0,3,3,3.193,0.4862,0.8818,0.8818,0.6382,0.3956,0.3956,0.2779,False,modelo,0
+RESP_0423,PythonQ032,Difference,¿Cuál es la diferencia entre del y remove() en Python?,El propósito de ambos es el mismo pero el comportamiento es diferente. del es una palabra clave usada para eliminar un objeto de la lista usando un índice. remove() es un método usado para eliminar valores de la lista usando el valor.,del() elimina el requerido. remove() elimina un archivo del conjunto.,4,3,3.5,4,3,3.1321,0.5886,0.8853,0.8853,0.6711,0.3937,0.2967,0.2497,False,modelo,1
+RESP_0428,PythonQ032,Difference,¿Cuál es la diferencia entre del y remove() en Python?,El propósito de ambos es el mismo pero el comportamiento es diferente. del es una palabra clave usada para eliminar un objeto de la lista usando un índice. remove() es un método usado para eliminar valores de la lista usando el valor.,"del() es una palabra clave y remove() es un método.
+La palabra clave del puede eliminar un solo valor de una lista o eliminar toda la lista a la vez.",4,4,4.0,4,3,2.9465,0.6259,0.8863,0.8863,0.6313,0.2823,0.2603,0.2278,False,modelo,1
+RESP_0434,PythonQ032,Difference,¿Cuál es la diferencia entre del y remove() en Python?,El propósito de ambos es el mismo pero el comportamiento es diferente. del es una palabra clave usada para eliminar un objeto de la lista usando un índice. remove() es un método usado para eliminar valores de la lista usando el valor.,"del() es una palabra clave. Puede usarse para eliminar un solo carácter o valor de una lista o puede usarse para toda la lista a la vez, pero remove() es un método integrado. Se usa para eliminar una sola variable de una lista.",5,5,5.0,5,3,3.2896,0.5027,0.8883,0.8883,0.7095,0.4179,0.3856,0.2635,False,modelo,2
+RESP_0439,PythonQ032,Difference,¿Cuál es la diferencia entre del y remove() en Python?,El propósito de ambos es el mismo pero el comportamiento es diferente. del es una palabra clave usada para eliminar un objeto de la lista usando un índice. remove() es un método usado para eliminar valores de la lista usando el valor.,"remove() quita el primer valor coincidente, no un índice específico.
+del() quita el elemento en un índice específico.",5,5,5.0,5,4,3.7945,0.8636,0.8994,0.8994,0.8636,0.7119,0.4202,0.2092,False,modelo,1
+RESP_0442,PythonQ039,Define,¿Qué se entiende por recursión?,Una función que se llama a sí misma se denomina recursión y esa función se llama función recursiva.,Llamar al valor por sí mismo. ,0,0,0.0,0,5,3.2277,0.6608,0.7366,0.6608,0.6608,0.6608,0.5087,0.3545,True,modelo,5
+RESP_0451,PythonQ039,Define,¿Qué se entiende por recursión?,Una función que se llama a sí misma se denomina recursión y esa función se llama función recursiva.,Llamándose a sí misma,3,3,3.0,3,5,3.599,0.7307,0.7721,0.7307,0.7307,0.7307,0.6348,0.2802,False,modelo,2
+RESP_0452,PythonQ039,Define,¿Qué se entiende por recursión?,Una función que se llama a sí misma se denomina recursión y esa función se llama función recursiva.,La recursión es el método que se llama a sí mismo para resolver algunos problemas,4,3,3.5,4,5,3.1887,0.633,0.7189,0.633,0.633,0.633,0.5708,0.3623,True,modelo,1
+RESP_0458,PythonQ039,Define,¿Qué se entiende por recursión?,Una función que se llama a sí misma se denomina recursión y esa función se llama función recursiva.,Es el método que llama a la función dentro de sí misma,4,4,4.0,4,5,3.2189,0.6315,0.7688,0.6315,0.6315,0.6315,0.5555,0.3562,True,modelo,1
+RESP_0465,PythonQ039,Define,¿Qué se entiende por recursión?,Una función que se llama a sí misma se denomina recursión y esa función se llama función recursiva.,Una función que se llama a sí misma se llama recursión y ese tipo de función se llama función recursiva.,5,5,5.0,5,5,3.7572,0.7464,0.7715,0.7464,0.7464,0.7464,0.7464,0.2486,False,modelo,0
+RESP_0466,PythonQ039,Define,¿Qué se entiende por recursión?,Una función que se llama a sí misma se denomina recursión y esa función se llama función recursiva.,Una función que se llama a sí misma se llama recursión y ese tipo de función se llama función recursiva.,5,5,5.0,5,5,3.7572,0.7464,0.7715,0.7464,0.7464,0.7464,0.7464,0.2486,False,modelo,0
+RESP_0477,PythonQ039,Define,¿Qué se entiende por recursión?,Una función que se llama a sí misma se denomina recursión y esa función se llama función recursiva.,"Recursión significa repetición.
+En el lenguaje Python, la recursión en funciones significa una función llamándose a sí misma dentro de la misma función.
+Ej:- def fun():
+             ----------
+             fun()",5,5,5.0,5,5,3.9847,0.8317,0.8317,0.8317,0.8317,0.8317,0.6579,0.2031,False,modelo,0
+RESP_0482,PythonQ046,Remember,¿Cuál es el valor de retorno por defecto de una función?,None es el valor de retorno por defecto de la función en Python.,Valor basura,0,0,0.0,0,5,2.6444,0.5289,0.5289,0.5289,0.5289,0.5289,0.5289,0.4711,True,modelo,5
+RESP_0483,PythonQ046,Remember,¿Cuál es el valor de retorno por defecto de una función?,None es el valor de retorno por defecto de la función en Python.,En Python no puede devolver un valor particular,0,0,0.0,0,5,2.9725,0.5945,0.5945,0.5945,0.5945,0.5945,0.5945,0.4055,True,modelo,5
+RESP_0493,PythonQ046,Remember,¿Cuál es el valor de retorno por defecto de una función?,None es el valor de retorno por defecto de la función en Python.,Por defecto una función en Python devuelve el valor None,5,5,5.0,5,5,2.883,0.5766,0.5766,0.5766,0.5766,0.5766,0.5766,0.4234,True,modelo,0
+RESP_0504,PythonQ046,Remember,¿Cuál es el valor de retorno por defecto de una función?,None es el valor de retorno por defecto de la función en Python.,El valor None se devuelve si no hay una sentencia return explícita,5,5,5.0,5,5,2.8669,0.5734,0.5734,0.5734,0.5734,0.5734,0.5734,0.4266,True,modelo,0
