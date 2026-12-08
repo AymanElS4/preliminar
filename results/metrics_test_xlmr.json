@@ -1,79 +1,79 @@
 {
   "n_samples": 101,
-  "qwk_score1": 0.0457,
-  "qwk_score2": 0.0474,
-  "qwk_avg": 0.0466,
-  "qwk_target": 0.0474,
-  "mae_target": 1.3663,
-  "mae_score1": 1.3861,
-  "mae_score2": 1.4653,
-  "accuracy_pct": 26.73,
-  "macro_f1": 0.1051,
+  "qwk_score1": 0.642,
+  "qwk_score2": 0.6154,
+  "qwk_avg": 0.6287,
+  "qwk_target": 0.648,
+  "mae_target": 0.8911,
+  "mae_score1": 0.9109,
+  "mae_score2": 1.0099,
+  "accuracy_pct": 38.61,
+  "macro_f1": 0.302,
   "f1_per_class": {
-    "0": 0.0,
-    "1": 0.0,
-    "2": 0.0,
-    "3": 0.1304,
-    "4": 0.5,
-    "5": 0.0
+    "0": 0.1053,
+    "1": 0.3,
+    "2": 0.25,
+    "3": 0.2,
+    "4": 0.557,
+    "5": 0.4
   },
-  "n_non_exact_errors": 74,
-  "pct_errors_within_1": 51.35,
-  "pct_all_within_1": 64.36,
-  "rps_target": 0.1868,
-  "rps_soft": 0.1802,
+  "n_non_exact_errors": 62,
+  "pct_errors_within_1": 74.19,
+  "pct_all_within_1": 84.16,
+  "rps_target": 0.1335,
+  "rps_soft": 0.1306,
   "brier_per_threshold_hard": {
-    "p>=1": 0.1231,
-    "p>=2": 0.1797,
-    "p>=3": 0.2208,
-    "p>=4": 0.2375,
-    "p>=5": 0.1728
+    "p>=1": 0.1179,
+    "p>=2": 0.1418,
+    "p>=3": 0.1224,
+    "p>=4": 0.1366,
+    "p>=5": 0.1487
   },
   "brier_per_threshold_soft": {
-    "p>=1": 0.118,
-    "p>=2": 0.1775,
-    "p>=3": 0.2178,
-    "p>=4": 0.2165,
-    "p>=5": 0.1713
+    "p>=1": 0.1132,
+    "p>=2": 0.1399,
+    "p>=3": 0.1237,
+    "p>=4": 0.1331,
+    "p>=5": 0.1434
   },
   "ece_per_threshold_hard": {
-    "p>=1": 0.1109,
-    "p>=2": 0.0591,
-    "p>=3": 0.0462,
-    "p>=4": 0.04,
-    "p>=5": 0.0605
+    "p>=1": 0.0873,
+    "p>=2": 0.0955,
+    "p>=3": 0.0809,
+    "p>=4": 0.0896,
+    "p>=5": 0.1182
   },
   "hitl_triage": {
-    "tau_u": 0.35,
-    "n_reviewed": 14,
-    "n_auto": 87,
-    "review_rate_pct": 13.86,
-    "mae_auto": 1.3103,
-    "mae_reviewed": 1.7143,
+    "tau_u": 0.31,
+    "n_reviewed": 21,
+    "n_auto": 80,
+    "review_rate_pct": 20.79,
+    "mae_auto": 0.8875,
+    "mae_reviewed": 0.9048,
     "mae_by_uord_interval": [
       {
         "interval": "[0.00, 0.15]",
-        "count": 0,
-        "mae": null
+        "count": 6,
+        "mae": 0.6667
       },
       {
         "interval": "(0.15, 0.25]",
-        "count": 0,
-        "mae": null
+        "count": 51,
+        "mae": 0.902
       },
       {
         "interval": "(0.25, 0.35]",
-        "count": 87,
-        "mae": 1.3103
+        "count": 44,
+        "mae": 0.9091
       },
       {
         "interval": "(0.35, 1.00]",
-        "count": 14,
-        "mae": 1.7143
+        "count": 0,
+        "mae": null
       }
     ]
   },
-  "batch_250_seconds": 60.4065,
+  "batch_250_seconds": 87.9474,
   "success_criteria_status": {
     "superacion_linea_base_acc_>=61.72%": "no_cumplido",
     "acuerdo_ordinal_qwk_promedio_>=0.75": "no_cumplido",
@@ -85,56 +85,56 @@
   },
   "confusion_matrix": [
     [
-      0,
-      0,
-      0,
+      1,
+      3,
       4,
-      9,
-      0
-    ],
-    [
-      0,
-      0,
       0,
       5,
+      0
+    ],
+    [
+      3,
+      3,
+      3,
+      0,
+      2,
+      0
+    ],
+    [
+      2,
+      2,
+      3,
       6,
+      0,
       0
     ],
     [
       0,
-      0,
-      0,
-      9,
-      4,
-      0
+      1,
+      1,
+      2,
+      3,
+      2
     ],
     [
       0,
       0,
       0,
       3,
-      6,
-      0
+      22,
+      7
     ],
     [
       0,
       0,
       0,
-      8,
-      24,
-      0
-    ],
-    [
       0,
-      0,
-      0,
-      8,
       15,
-      0
+      8
     ]
   ],
   "model": "xlm-roberta-base-coral-v0.1-proto10q",
   "test_special_samples": 0,
   "none_in_test_count": 0,
-  "tau_u_used": 0.35
+  "tau_u_used": 0.31
 }

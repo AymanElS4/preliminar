@@ -1,102 +1,102 @@
 ID,QuestionID,nota_final,E_Y_X,C_pm1,U_ord,confianza,requiere_revision,motivo_revision,origen,version_modelo,p1,p2,p3,p4,p5
-RESP_0001,PythonQ002,3,2.8429,0.4168,0.3448,0.6552,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.758,0.7003,0.6012,0.4999,0.2835
-RESP_0005,PythonQ002,4,2.8451,0.6017,0.3445,0.6555,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7584,0.7007,0.6017,0.5004,0.2839
-RESP_0006,PythonQ002,3,2.8386,0.4168,0.3449,0.6551,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7573,0.6995,0.6002,0.4989,0.2827
-RESP_0016,PythonQ002,4,2.9161,0.618,0.336,0.664,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7691,0.7139,0.618,0.5172,0.298
-RESP_0019,PythonQ002,4,2.8708,0.6076,0.3414,0.6586,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7623,0.7055,0.6076,0.5065,0.289
-RESP_0021,PythonQ002,4,2.9783,0.6321,0.3286,0.6714,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7783,0.7253,0.6321,0.532,0.3107
-RESP_0030,PythonQ002,4,2.8943,0.613,0.3386,0.6614,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7658,0.7099,0.613,0.512,0.2936
-RESP_0036,PythonQ002,4,2.8869,0.6113,0.3395,0.6605,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7647,0.7085,0.6113,0.5103,0.2921
-RESP_0043,PythonQ002,4,2.8795,0.6096,0.3404,0.6596,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7636,0.7071,0.6096,0.5085,0.2907
-RESP_0050,PythonQ003,4,3.0915,0.6575,0.3157,0.6843,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7946,0.7454,0.6575,0.5591,0.3349
-RESP_0057,PythonQ003,4,3.0905,0.6573,0.3158,0.6842,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7944,0.7452,0.6573,0.5588,0.3347
-RESP_0066,PythonQ003,4,3.0552,0.6494,0.3198,0.6802,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7894,0.739,0.6494,0.5504,0.327
-RESP_0068,PythonQ003,4,3.0448,0.6471,0.3209,0.6791,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7879,0.7372,0.6471,0.5479,0.3247
-RESP_0070,PythonQ003,4,3.0343,0.6447,0.3221,0.6779,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7864,0.7353,0.6447,0.5453,0.3225
-RESP_0077,PythonQ003,4,3.0495,0.6481,0.3204,0.6796,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7886,0.738,0.6481,0.549,0.3258
-RESP_0079,PythonQ003,4,3.1308,0.6663,0.3113,0.6887,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8001,0.7523,0.6663,0.5685,0.3436
-RESP_0080,PythonQ003,4,3.0768,0.6543,0.3173,0.6827,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7925,0.7428,0.6543,0.5555,0.3317
-RESP_0081,PythonQ003,4,3.1051,0.6606,0.3141,0.6859,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7965,0.7478,0.6606,0.5623,0.3379
-RESP_0091,PythonQ013,4,2.921,0.6191,0.3354,0.6646,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7698,0.7148,0.6191,0.5184,0.299
-RESP_0097,PythonQ013,4,2.9024,0.6148,0.3376,0.6624,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.767,0.7114,0.6148,0.5139,0.2952
-RESP_0099,PythonQ013,4,2.9259,0.6202,0.3348,0.6652,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7705,0.7157,0.6202,0.5195,0.2999
-RESP_0104,PythonQ013,4,2.9542,0.6266,0.3314,0.6686,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7748,0.7209,0.6266,0.5262,0.3057
-RESP_0105,PythonQ013,4,2.9196,0.6188,0.3355,0.6645,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7696,0.7145,0.6188,0.518,0.2987
-RESP_0112,PythonQ013,4,2.9582,0.6275,0.331,0.669,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7753,0.7216,0.6275,0.5272,0.3065
-RESP_0122,PythonQ017,4,2.8617,0.6055,0.3425,0.6575,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7609,0.7038,0.6055,0.5043,0.2872
-RESP_0123,PythonQ017,4,2.9079,0.6161,0.3369,0.6631,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7679,0.7124,0.6161,0.5152,0.2963
-RESP_0126,PythonQ017,4,2.8446,0.6016,0.3446,0.6554,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7583,0.7006,0.6016,0.5003,0.2838
-RESP_0135,PythonQ017,4,2.8949,0.6131,0.3385,0.6615,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7659,0.71,0.6131,0.5122,0.2937
-RESP_0141,PythonQ017,4,2.8825,0.6103,0.34,0.66,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.764,0.7077,0.6103,0.5092,0.2913
-RESP_0147,PythonQ017,4,2.9507,0.6258,0.3319,0.6681,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7742,0.7202,0.6258,0.5254,0.305
-RESP_0156,PythonQ022,3,2.6499,0.4154,0.3511,0.6489,True,U_ord (0.3511) > tau_U (0.35),modelo_revision_pendiente,xlm-roberta-base-coral-v0.1-proto10q,0.7275,0.6632,0.5565,0.4549,0.2478
-RESP_0157,PythonQ022,3,2.6368,0.4151,0.3516,0.6484,True,U_ord (0.3516) > tau_U (0.35),modelo_revision_pendiente,xlm-roberta-base-coral-v0.1-proto10q,0.7253,0.6606,0.5534,0.4519,0.2455
-RESP_0160,PythonQ022,3,2.6401,0.4152,0.3515,0.6485,True,U_ord (0.3515) > tau_U (0.35),modelo_revision_pendiente,xlm-roberta-base-coral-v0.1-proto10q,0.7258,0.6613,0.5542,0.4526,0.2461
-RESP_0164,PythonQ022,3,2.7152,0.4165,0.3488,0.6512,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.738,0.676,0.5717,0.47,0.2595
-RESP_0166,PythonQ022,3,2.6451,0.4153,0.3513,0.6487,True,U_ord (0.3513) > tau_U (0.35),modelo_revision_pendiente,xlm-roberta-base-coral-v0.1-proto10q,0.7267,0.6623,0.5554,0.4538,0.247
-RESP_0177,PythonQ022,3,2.6702,0.4158,0.3504,0.6496,True,U_ord (0.3504) > tau_U (0.35),modelo_revision_pendiente,xlm-roberta-base-coral-v0.1-proto10q,0.7308,0.6672,0.5612,0.4596,0.2514
-RESP_0179,PythonQ022,3,2.6878,0.4161,0.3497,0.6503,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7336,0.6706,0.5653,0.4637,0.2546
-RESP_0180,PythonQ022,3,2.6848,0.416,0.3498,0.6502,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7331,0.67,0.5646,0.4629,0.254
-RESP_0181,PythonQ022,3,2.677,0.4159,0.3501,0.6499,True,U_ord (0.3501) > tau_U (0.35),modelo_revision_pendiente,xlm-roberta-base-coral-v0.1-proto10q,0.7319,0.6685,0.5628,0.4612,0.2526
-RESP_0197,PythonQ022,3,2.7203,0.4165,0.3486,0.6514,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7388,0.6769,0.5729,0.4712,0.2604
-RESP_0199,PythonQ022,3,2.677,0.4159,0.3501,0.6499,True,U_ord (0.3501) > tau_U (0.35),modelo_revision_pendiente,xlm-roberta-base-coral-v0.1-proto10q,0.7319,0.6685,0.5628,0.4612,0.2526
-RESP_0200,PythonQ022,3,2.7005,0.4163,0.3493,0.6507,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7356,0.6731,0.5683,0.4666,0.2568
-RESP_0201,PythonQ022,3,2.7441,0.4167,0.3478,0.6522,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7426,0.6816,0.5784,0.4767,0.2648
-RESP_0223,PythonQ022,3,2.6918,0.4161,0.3496,0.6504,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7343,0.6714,0.5663,0.4646,0.2553
-RESP_0228,PythonQ022,3,2.6993,0.4162,0.3493,0.6507,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7355,0.6729,0.568,0.4663,0.2566
-RESP_0242,PythonQ024,4,2.8773,0.6091,0.3406,0.6594,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7632,0.7067,0.6091,0.508,0.2902
-RESP_0247,PythonQ024,4,2.8613,0.6054,0.3426,0.6574,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7608,0.7038,0.6054,0.5042,0.2871
-RESP_0248,PythonQ024,4,2.8616,0.6055,0.3425,0.6575,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7609,0.7038,0.6055,0.5043,0.2871
-RESP_0254,PythonQ024,4,2.8645,0.6062,0.3422,0.6578,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7613,0.7044,0.6062,0.505,0.2877
-RESP_0256,PythonQ024,4,2.8781,0.6093,0.3405,0.6595,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7634,0.7069,0.6093,0.5082,0.2904
-RESP_0267,PythonQ024,4,2.8944,0.613,0.3386,0.6614,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7658,0.7099,0.613,0.512,0.2936
-RESP_0268,PythonQ024,4,2.919,0.6186,0.3356,0.6644,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7695,0.7144,0.6186,0.5179,0.2986
-RESP_0271,PythonQ024,4,2.8946,0.6131,0.3385,0.6615,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7659,0.7099,0.6131,0.5121,0.2937
-RESP_0276,PythonQ024,4,2.8703,0.6075,0.3415,0.6585,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7622,0.7054,0.6075,0.5063,0.2888
-RESP_0282,PythonQ024,4,2.9269,0.6204,0.3347,0.6653,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7707,0.7159,0.6204,0.5197,0.3001
-RESP_0285,PythonQ024,4,2.9057,0.6156,0.3372,0.6628,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7675,0.712,0.6156,0.5147,0.2959
-RESP_0298,PythonQ024,4,2.9364,0.6226,0.3335,0.6665,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7721,0.7176,0.6226,0.522,0.3021
-RESP_0305,PythonQ024,4,2.918,0.6184,0.3357,0.6643,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7694,0.7143,0.6184,0.5176,0.2983
-RESP_0308,PythonQ024,4,2.9494,0.6255,0.332,0.668,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.774,0.72,0.6255,0.5251,0.3047
-RESP_0309,PythonQ024,4,2.9251,0.62,0.3349,0.6651,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7704,0.7156,0.62,0.5193,0.2998
-RESP_0313,PythonQ024,4,2.9145,0.6176,0.3362,0.6638,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7689,0.7136,0.6176,0.5168,0.2976
-RESP_0316,PythonQ024,4,2.9547,0.6267,0.3314,0.6686,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7748,0.721,0.6267,0.5264,0.3058
-RESP_0323,PythonQ028,3,2.5948,0.414,0.3533,0.6467,True,U_ord (0.3533) > tau_U (0.35),modelo_revision_pendiente,xlm-roberta-base-coral-v0.1-proto10q,0.7184,0.6523,0.5436,0.4422,0.2383
-RESP_0326,PythonQ028,3,2.567,0.4131,0.3544,0.6456,True,U_ord (0.3544) > tau_U (0.35),modelo_revision_pendiente,xlm-roberta-base-coral-v0.1-proto10q,0.7137,0.6467,0.5371,0.4359,0.2336
-RESP_0327,PythonQ028,3,2.6061,0.4143,0.3528,0.6472,True,U_ord (0.3528) > tau_U (0.35),modelo_revision_pendiente,xlm-roberta-base-coral-v0.1-proto10q,0.7202,0.6545,0.5463,0.4448,0.2402
-RESP_0335,PythonQ028,3,2.7353,0.4167,0.3481,0.6519,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7412,0.6799,0.5764,0.4747,0.2632
-RESP_0339,PythonQ028,3,2.5903,0.4139,0.3534,0.6466,True,U_ord (0.3534) > tau_U (0.35),modelo_revision_pendiente,xlm-roberta-base-coral-v0.1-proto10q,0.7176,0.6514,0.5426,0.4412,0.2375
-RESP_0352,PythonQ028,3,2.6205,0.4147,0.3522,0.6478,True,U_ord (0.3522) > tau_U (0.35),modelo_revision_pendiente,xlm-roberta-base-coral-v0.1-proto10q,0.7226,0.6574,0.5497,0.4481,0.2427
-RESP_0354,PythonQ028,3,2.6831,0.416,0.3499,0.6501,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7329,0.6697,0.5643,0.4626,0.2537
-RESP_0360,PythonQ028,3,2.5932,0.4139,0.3533,0.6467,True,U_ord (0.3533) > tau_U (0.35),modelo_revision_pendiente,xlm-roberta-base-coral-v0.1-proto10q,0.7181,0.652,0.5432,0.4419,0.238
-RESP_0366,PythonQ028,3,2.6732,0.4158,0.3503,0.6497,True,U_ord (0.3503) > tau_U (0.35),modelo_revision_pendiente,xlm-roberta-base-coral-v0.1-proto10q,0.7312,0.6678,0.5619,0.4603,0.252
-RESP_0373,PythonQ028,3,2.691,0.4161,0.3496,0.6504,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7341,0.6713,0.5661,0.4644,0.2551
-RESP_0374,PythonQ028,3,2.691,0.4161,0.3496,0.6504,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7341,0.6713,0.5661,0.4644,0.2551
-RESP_0379,PythonQ028,3,2.6888,0.4161,0.3497,0.6503,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7338,0.6708,0.5656,0.4639,0.2547
-RESP_0391,PythonQ028,3,2.8255,0.4169,0.3453,0.6547,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7553,0.697,0.5972,0.4958,0.2801
-RESP_0392,PythonQ028,3,2.8255,0.4169,0.3453,0.6547,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7553,0.697,0.5972,0.4958,0.2801
-RESP_0393,PythonQ028,3,2.8255,0.4169,0.3453,0.6547,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7553,0.697,0.5972,0.4958,0.2801
-RESP_0394,PythonQ028,3,2.8255,0.4169,0.3453,0.6547,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7553,0.697,0.5972,0.4958,0.2801
-RESP_0395,PythonQ028,3,2.8255,0.4169,0.3453,0.6547,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7553,0.697,0.5972,0.4958,0.2801
-RESP_0396,PythonQ028,3,2.8255,0.4169,0.3453,0.6547,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7553,0.697,0.5972,0.4958,0.2801
-RESP_0397,PythonQ028,3,2.8255,0.4169,0.3453,0.6547,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7553,0.697,0.5972,0.4958,0.2801
-RESP_0398,PythonQ028,3,2.8255,0.4169,0.3453,0.6547,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7553,0.697,0.5972,0.4958,0.2801
-RESP_0405,PythonQ032,4,2.8953,0.6132,0.3385,0.6615,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.766,0.7101,0.6132,0.5123,0.2938
-RESP_0406,PythonQ032,4,2.9385,0.6231,0.3333,0.6667,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7724,0.718,0.6231,0.5225,0.3025
-RESP_0407,PythonQ032,4,2.9184,0.6185,0.3357,0.6643,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7694,0.7143,0.6185,0.5177,0.2984
-RESP_0416,PythonQ032,4,2.9125,0.6171,0.3364,0.6636,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7685,0.7132,0.6171,0.5163,0.2972
-RESP_0423,PythonQ032,4,2.8901,0.612,0.3391,0.6609,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7652,0.7091,0.612,0.511,0.2928
-RESP_0428,PythonQ032,4,2.9608,0.6281,0.3307,0.6693,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7757,0.7221,0.6281,0.5278,0.3071
-RESP_0434,PythonQ032,4,2.944,0.6243,0.3327,0.6673,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7732,0.719,0.6243,0.5238,0.3036
-RESP_0439,PythonQ032,4,2.914,0.6175,0.3362,0.6638,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7688,0.7135,0.6175,0.5167,0.2975
-RESP_0442,PythonQ039,4,3.0567,0.6498,0.3196,0.6804,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7896,0.7393,0.6498,0.5507,0.3273
-RESP_0451,PythonQ039,4,3.0804,0.6551,0.3169,0.6831,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.793,0.7435,0.6551,0.5564,0.3325
-RESP_0452,PythonQ039,4,3.0654,0.6517,0.3186,0.6814,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7909,0.7408,0.6517,0.5528,0.3292
-RESP_0458,PythonQ039,4,3.0442,0.6469,0.321,0.679,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7878,0.7371,0.6469,0.5477,0.3246
-RESP_0465,PythonQ039,4,3.2251,0.6871,0.3011,0.6989,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.813,0.7684,0.6871,0.5913,0.3653
-RESP_0466,PythonQ039,4,3.2251,0.6871,0.3011,0.6989,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.813,0.7684,0.6871,0.5913,0.3653
-RESP_0477,PythonQ039,4,3.0142,0.6402,0.3245,0.6755,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7835,0.7317,0.6402,0.5405,0.3182
-RESP_0482,PythonQ046,4,2.85,0.6028,0.3439,0.6561,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7591,0.7016,0.6028,0.5016,0.2849
-RESP_0483,PythonQ046,4,2.8715,0.6078,0.3413,0.6587,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7624,0.7057,0.6078,0.5066,0.2891
-RESP_0493,PythonQ046,4,2.8748,0.6085,0.3409,0.6591,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7629,0.7063,0.6085,0.5074,0.2897
-RESP_0504,PythonQ046,4,2.8664,0.6066,0.3419,0.6581,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7616,0.7047,0.6066,0.5054,0.2881
+RESP_0001,PythonQ002,3,2.5494,0.4503,0.3369,0.6631,True,U_ord (0.3369) > tau_U (0.31),modelo_revision_pendiente,xlm-roberta-base-coral-v0.1-proto10q,0.7429,0.6688,0.5208,0.3984,0.2185
+RESP_0005,PythonQ002,2,2.4687,0.3571,0.3389,0.6611,True,U_ord (0.3389) > tau_U (0.31),modelo_revision_pendiente,xlm-roberta-base-coral-v0.1-proto10q,0.7342,0.6527,0.4962,0.3771,0.2084
+RESP_0006,PythonQ002,3,2.9059,0.4676,0.3247,0.6753,True,U_ord (0.3247) > tau_U (0.31),modelo_revision_pendiente,xlm-roberta-base-coral-v0.1-proto10q,0.779,0.7352,0.6271,0.4969,0.2677
+RESP_0016,PythonQ002,4,3.7325,0.8428,0.2241,0.7759,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8613,0.8613,0.8428,0.7405,0.4266
+RESP_0019,PythonQ002,4,3.4135,0.7666,0.2594,0.7406,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.827,0.819,0.7666,0.6457,0.3552
+RESP_0021,PythonQ002,5,4.0179,0.822,0.1964,0.8036,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8963,0.8963,0.8963,0.822,0.5068
+RESP_0030,PythonQ002,4,3.8364,0.8651,0.2142,0.7858,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8734,0.8734,0.8651,0.7707,0.4537
+RESP_0036,PythonQ002,4,3.4949,0.787,0.2498,0.7502,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8345,0.8314,0.787,0.67,0.372
+RESP_0043,PythonQ002,4,3.8223,0.8622,0.2155,0.7845,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8718,0.8718,0.8622,0.7667,0.4499
+RESP_0050,PythonQ003,5,4.184,0.8663,0.1632,0.8368,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.9182,0.9182,0.9182,0.8663,0.5631
+RESP_0057,PythonQ003,5,4.1694,0.8625,0.1661,0.8339,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.9163,0.9163,0.9163,0.8625,0.5578
+RESP_0066,PythonQ003,5,4.1432,0.8557,0.1714,0.8286,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.913,0.913,0.913,0.8557,0.5485
+RESP_0068,PythonQ003,5,4.1683,0.8622,0.1663,0.8337,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.9162,0.9162,0.9162,0.8622,0.5574
+RESP_0070,PythonQ003,5,4.1753,0.8641,0.1649,0.8351,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.9171,0.9171,0.9171,0.8641,0.56
+RESP_0077,PythonQ003,5,4.1229,0.8504,0.1754,0.8246,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.9104,0.9104,0.9104,0.8504,0.5414
+RESP_0079,PythonQ003,5,4.1947,0.869,0.1611,0.8389,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.9195,0.9195,0.9195,0.869,0.567
+RESP_0080,PythonQ003,5,4.2162,0.8745,0.1568,0.8432,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.9222,0.9222,0.9222,0.8745,0.575
+RESP_0081,PythonQ003,5,4.1895,0.8677,0.1621,0.8379,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.9189,0.9189,0.9189,0.8677,0.5651
+RESP_0091,PythonQ013,2,2.209,0.3937,0.3206,0.6794,True,U_ord (0.3206) > tau_U (0.31),modelo_revision_pendiente,xlm-roberta-base-coral-v0.1-proto10q,0.7049,0.5981,0.417,0.3111,0.1779
+RESP_0097,PythonQ013,2,2.2207,0.3922,0.3214,0.6786,True,U_ord (0.3214) > tau_U (0.31),modelo_revision_pendiente,xlm-roberta-base-coral-v0.1-proto10q,0.7063,0.6007,0.4205,0.314,0.1792
+RESP_0099,PythonQ013,3,2.5897,0.453,0.3352,0.6648,True,U_ord (0.3352) > tau_U (0.31),modelo_revision_pendiente,xlm-roberta-base-coral-v0.1-proto10q,0.7471,0.6767,0.533,0.4092,0.2237
+RESP_0104,PythonQ013,4,3.7215,0.8404,0.2252,0.7748,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.86,0.86,0.8404,0.7372,0.4239
+RESP_0105,PythonQ013,4,3.694,0.8342,0.228,0.772,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8568,0.8568,0.8342,0.7291,0.4171
+RESP_0112,PythonQ013,4,3.6863,0.8324,0.2288,0.7712,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8559,0.8559,0.8324,0.7269,0.4152
+RESP_0122,PythonQ017,2,2.209,0.3937,0.3206,0.6794,True,U_ord (0.3206) > tau_U (0.31),modelo_revision_pendiente,xlm-roberta-base-coral-v0.1-proto10q,0.7049,0.5981,0.417,0.3112,0.1779
+RESP_0123,PythonQ017,4,3.358,0.7523,0.2661,0.7339,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8218,0.8104,0.7523,0.6292,0.3443
+RESP_0126,PythonQ017,2,1.9315,0.4243,0.3046,0.6954,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.67,0.5342,0.3335,0.2457,0.1481
+RESP_0135,PythonQ017,4,3.7357,0.8435,0.2238,0.7762,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8617,0.8617,0.8435,0.7414,0.4274
+RESP_0141,PythonQ017,4,3.701,0.8358,0.2273,0.7727,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8576,0.8576,0.8358,0.7312,0.4188
+RESP_0147,PythonQ017,4,3.9204,0.8822,0.2068,0.7932,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8831,0.8831,0.8822,0.7948,0.4773
+RESP_0156,PythonQ022,1,1.4256,0.8075,0.2485,0.7515,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.5916,0.4004,0.1925,0.1418,0.0993
+RESP_0157,PythonQ022,1,1.6218,0.7553,0.2744,0.7256,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.6249,0.4552,0.2447,0.1796,0.1175
+RESP_0160,PythonQ022,1,1.6133,0.7576,0.2732,0.7268,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.6235,0.4529,0.2424,0.1779,0.1167
+RESP_0164,PythonQ022,2,2.3873,0.3693,0.3329,0.6671,True,U_ord (0.3329) > tau_U (0.31),modelo_revision_pendiente,xlm-roberta-base-coral-v0.1-proto10q,0.7253,0.6361,0.4714,0.356,0.1985
+RESP_0166,PythonQ022,3,2.8413,0.4656,0.3264,0.6736,True,U_ord (0.3264) > tau_U (0.31),modelo_revision_pendiente,xlm-roberta-base-coral-v0.1-proto10q,0.7726,0.7237,0.6082,0.4786,0.2581
+RESP_0177,PythonQ022,2,2.2889,0.3832,0.3259,0.6741,True,U_ord (0.3259) > tau_U (0.31),modelo_revision_pendiente,xlm-roberta-base-coral-v0.1-proto10q,0.7142,0.6154,0.4413,0.331,0.187
+RESP_0179,PythonQ022,3,2.5952,0.4533,0.335,0.665,True,U_ord (0.3350) > tau_U (0.31),modelo_revision_pendiente,xlm-roberta-base-coral-v0.1-proto10q,0.7477,0.6777,0.5347,0.4107,0.2244
+RESP_0180,PythonQ022,4,3.0064,0.6561,0.312,0.688,True,U_ord (0.3120) > tau_U (0.31),modelo_revision_pendiente,xlm-roberta-base-coral-v0.1-proto10q,0.7887,0.7527,0.6561,0.5257,0.2831
+RESP_0181,PythonQ022,3,2.6829,0.4585,0.3316,0.6684,True,U_ord (0.3316) > tau_U (0.31),modelo_revision_pendiente,xlm-roberta-base-coral-v0.1-proto10q,0.7567,0.6945,0.5611,0.4346,0.236
+RESP_0197,PythonQ022,4,3.2744,0.7303,0.2766,0.7234,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.814,0.7972,0.7303,0.6043,0.3286
+RESP_0199,PythonQ022,3,2.6829,0.4585,0.3316,0.6684,True,U_ord (0.3316) > tau_U (0.31),modelo_revision_pendiente,xlm-roberta-base-coral-v0.1-proto10q,0.7567,0.6945,0.5611,0.4346,0.236
+RESP_0200,PythonQ022,4,3.1899,0.7075,0.2874,0.7126,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8061,0.7835,0.7075,0.5793,0.3135
+RESP_0201,PythonQ022,4,3.3334,0.7459,0.2692,0.7308,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8195,0.8065,0.7459,0.6218,0.3396
+RESP_0223,PythonQ022,3,2.8944,0.4673,0.325,0.675,True,U_ord (0.3250) > tau_U (0.31),modelo_revision_pendiente,xlm-roberta-base-coral-v0.1-proto10q,0.7778,0.7332,0.6238,0.4937,0.2659
+RESP_0228,PythonQ022,4,3.0469,0.6676,0.3064,0.6936,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7926,0.7597,0.6676,0.5375,0.2895
+RESP_0242,PythonQ024,1,1.6091,0.7588,0.2727,0.7273,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.6229,0.4517,0.2412,0.177,0.1163
+RESP_0247,PythonQ024,1,1.7002,0.7334,0.2852,0.7148,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.6371,0.476,0.2666,0.1956,0.125
+RESP_0248,PythonQ024,1,1.7877,0.7085,0.2975,0.7025,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.65,0.4986,0.2915,0.2141,0.1336
+RESP_0254,PythonQ024,2,2.1609,0.3997,0.3175,0.6825,True,U_ord (0.3175) > tau_U (0.31),modelo_revision_pendiente,xlm-roberta-base-coral-v0.1-proto10q,0.6991,0.5875,0.4024,0.2994,0.1725
+RESP_0256,PythonQ024,2,1.7988,0.4352,0.2986,0.7014,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.6516,0.5014,0.2947,0.2164,0.1347
+RESP_0267,PythonQ024,3,2.6732,0.458,0.332,0.668,True,U_ord (0.3320) > tau_U (0.31),modelo_revision_pendiente,xlm-roberta-base-coral-v0.1-proto10q,0.7557,0.6927,0.5582,0.4319,0.2347
+RESP_0268,PythonQ024,3,2.6246,0.4552,0.3338,0.6662,True,U_ord (0.3338) > tau_U (0.31),modelo_revision_pendiente,xlm-roberta-base-coral-v0.1-proto10q,0.7507,0.6834,0.5435,0.4187,0.2282
+RESP_0271,PythonQ024,2,2.1574,0.4001,0.3173,0.6827,True,U_ord (0.3173) > tau_U (0.31),modelo_revision_pendiente,xlm-roberta-base-coral-v0.1-proto10q,0.6987,0.5867,0.4013,0.2986,0.1721
+RESP_0276,PythonQ024,1,1.7856,0.7091,0.2972,0.7028,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.6497,0.4981,0.2909,0.2136,0.1333
+RESP_0282,PythonQ024,4,3.6291,0.8193,0.2348,0.7652,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8491,0.8491,0.8193,0.7099,0.4017
+RESP_0285,PythonQ024,4,3.392,0.7611,0.262,0.738,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.825,0.8157,0.7611,0.6393,0.351
+RESP_0298,PythonQ024,4,2.9776,0.6479,0.3159,0.6841,True,U_ord (0.3159) > tau_U (0.31),modelo_revision_pendiente,xlm-roberta-base-coral-v0.1-proto10q,0.7859,0.7478,0.6479,0.5175,0.2786
+RESP_0305,PythonQ024,3,2.6911,0.4589,0.3313,0.6687,True,U_ord (0.3313) > tau_U (0.31),modelo_revision_pendiente,xlm-roberta-base-coral-v0.1-proto10q,0.7576,0.696,0.5635,0.4368,0.2371
+RESP_0308,PythonQ024,4,3.6701,0.8287,0.2305,0.7695,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.854,0.854,0.8287,0.7221,0.4113
+RESP_0309,PythonQ024,4,3.2896,0.7343,0.2746,0.7254,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8154,0.7996,0.7343,0.6088,0.3314
+RESP_0313,PythonQ024,4,3.1435,0.6947,0.2935,0.7065,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8017,0.7759,0.6947,0.5657,0.3055
+RESP_0316,PythonQ024,4,3.6311,0.8197,0.2346,0.7654,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8493,0.8493,0.8197,0.7105,0.4021
+RESP_0323,PythonQ028,0,0.6993,0.8302,0.1399,0.8601,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.4092,0.1698,0.045,0.0377,0.0377
+RESP_0326,PythonQ028,0,0.7737,0.8055,0.1547,0.8453,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.4345,0.1945,0.0558,0.0445,0.0445
+RESP_0327,PythonQ028,0,0.6808,0.8363,0.1362,0.8638,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.4026,0.1637,0.0424,0.036,0.036
+RESP_0335,PythonQ028,2,1.8191,0.4337,0.2994,0.7006,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.6545,0.5065,0.3006,0.2208,0.1367
+RESP_0339,PythonQ028,0,0.6988,0.8303,0.1398,0.8602,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.409,0.1697,0.0449,0.0376,0.0376
+RESP_0352,PythonQ028,1,1.1544,0.8724,0.2161,0.7839,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.537,0.3186,0.1276,0.0956,0.0756
+RESP_0354,PythonQ028,0,0.9907,0.7338,0.1981,0.8019,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.4975,0.2662,0.0936,0.0714,0.062
+RESP_0360,PythonQ028,0,0.6914,0.8328,0.1383,0.8617,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.4064,0.1672,0.0439,0.037,0.037
+RESP_0366,PythonQ028,1,1.0214,0.9004,0.2021,0.7979,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.5054,0.2762,0.0996,0.0757,0.0645
+RESP_0373,PythonQ028,4,3.0934,0.6807,0.3002,0.6998,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.797,0.7675,0.6807,0.551,0.2971
+RESP_0374,PythonQ028,4,3.0934,0.6807,0.3002,0.6998,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.797,0.7675,0.6807,0.551,0.2971
+RESP_0379,PythonQ028,4,3.0715,0.6746,0.3031,0.6969,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.7949,0.7638,0.6746,0.5446,0.2935
+RESP_0391,PythonQ028,4,3.7067,0.837,0.2267,0.7733,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8583,0.8583,0.837,0.7329,0.4202
+RESP_0392,PythonQ028,4,3.7067,0.837,0.2267,0.7733,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8583,0.8583,0.837,0.7329,0.4202
+RESP_0393,PythonQ028,4,3.7067,0.837,0.2267,0.7733,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8583,0.8583,0.837,0.7329,0.4202
+RESP_0394,PythonQ028,4,3.7067,0.837,0.2267,0.7733,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8583,0.8583,0.837,0.7329,0.4202
+RESP_0395,PythonQ028,4,3.7067,0.837,0.2267,0.7733,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8583,0.8583,0.837,0.7329,0.4202
+RESP_0396,PythonQ028,4,3.7067,0.837,0.2267,0.7733,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8583,0.8583,0.837,0.7329,0.4202
+RESP_0397,PythonQ028,4,3.7067,0.837,0.2267,0.7733,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8583,0.8583,0.837,0.7329,0.4202
+RESP_0398,PythonQ028,4,3.7067,0.837,0.2267,0.7733,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8583,0.8583,0.837,0.7329,0.4202
+RESP_0405,PythonQ032,4,3.5467,0.7997,0.2439,0.7561,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8393,0.8392,0.7997,0.6854,0.3831
+RESP_0406,PythonQ032,4,3.8561,0.8692,0.2124,0.7876,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8757,0.8757,0.8692,0.7764,0.4591
+RESP_0407,PythonQ032,4,3.6876,0.8327,0.2287,0.7713,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.856,0.856,0.8327,0.7272,0.4155
+RESP_0416,PythonQ032,4,3.7518,0.847,0.2222,0.7778,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8636,0.8636,0.847,0.7461,0.4315
+RESP_0423,PythonQ032,4,3.6727,0.8294,0.2302,0.7698,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8543,0.8543,0.8294,0.7229,0.412
+RESP_0428,PythonQ032,5,4.0425,0.8288,0.1915,0.8085,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8997,0.8997,0.8997,0.8288,0.5146
+RESP_0434,PythonQ032,5,4.0643,0.8347,0.1871,0.8129,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.9026,0.9026,0.9026,0.8347,0.5217
+RESP_0439,PythonQ032,5,4.113,0.8478,0.1774,0.8226,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.9091,0.9091,0.9091,0.8478,0.538
+RESP_0442,PythonQ039,4,3.8272,0.8632,0.215,0.785,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8724,0.8724,0.8632,0.7681,0.4512
+RESP_0451,PythonQ039,5,4.0704,0.8364,0.1859,0.8141,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.9034,0.9034,0.9034,0.8364,0.5237
+RESP_0452,PythonQ039,5,4.008,0.8193,0.1984,0.8016,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.895,0.895,0.895,0.8193,0.5037
+RESP_0458,PythonQ039,4,3.9573,0.888,0.2038,0.7962,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.888,0.888,0.888,0.8052,0.4882
+RESP_0465,PythonQ039,5,4.4043,0.9188,0.1191,0.8809,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.9445,0.9445,0.9445,0.9188,0.652
+RESP_0466,PythonQ039,5,4.4043,0.9188,0.1191,0.8809,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.9445,0.9445,0.9445,0.9188,0.652
+RESP_0477,PythonQ039,4,3.8415,0.8662,0.2137,0.7863,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.874,0.874,0.8662,0.7722,0.4551
+RESP_0482,PythonQ046,4,3.4595,0.7783,0.2539,0.7461,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8312,0.826,0.7783,0.6594,0.3646
+RESP_0483,PythonQ046,4,3.4838,0.7843,0.2511,0.7489,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8335,0.8297,0.7843,0.6667,0.3696
+RESP_0493,PythonQ046,4,3.8538,0.8687,0.2126,0.7874,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8754,0.8754,0.8687,0.7758,0.4585
+RESP_0504,PythonQ046,4,3.5342,0.7967,0.2453,0.7547,False,,modelo,xlm-roberta-base-coral-v0.1-proto10q,0.8381,0.8373,0.7967,0.6817,0.3804

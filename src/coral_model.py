@@ -183,7 +183,7 @@ def train_transformer_coral(
     lr: float = 2e-5,
     weight_decay: float = 0.01,
     warmup_ratio: float = 0.10,
-    max_epochs: int = 1,
+    max_epochs: int = 5,
     patience: int = 2,
     dropout_rate: float = 0.2,
     seed: int = 1044,

@@ -134,7 +134,7 @@
     ]
   ],
   "model": "tfidf-ordinal-logreg-v0.1-proto10q",
-  "train_seconds": 0.3766,
+  "train_seconds": 0.8435,
   "train_valid_samples": 322,
   "train_special_samples": 1,
   "val_special_samples": 0,

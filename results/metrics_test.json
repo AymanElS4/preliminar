@@ -73,7 +73,7 @@
       }
     ]
   },
-  "batch_250_seconds": 0.1578,
+  "batch_250_seconds": 0.3594,
   "success_criteria_status": {
     "superacion_linea_base_acc_>=61.72%": "no_cumplido",
     "acuerdo_ordinal_qwk_promedio_>=0.75": "no_cumplido",
